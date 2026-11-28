@@ -30,6 +30,9 @@
   background: #0B0E14 !important;
   font-family: Inter, system-ui, sans-serif;
 }
+.leaflet-tile-pane {
+  filter: invert(100%) hue-rotate(180deg) brightness(95%) contrast(90%);
+}
 .leaflet-popup-content-wrapper,
 .leaflet-popup-tip {
   background: #131722 !important;

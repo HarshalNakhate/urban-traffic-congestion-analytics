@@ -60,9 +60,8 @@ export const HotspotMapSimulator: React.FC<HotspotMapSimulatorProps> = ({
       zoomControl: true,
     })
 
-    L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
-      attribution: '&copy; OpenStreetMap &copy; CARTO',
-      subdomains: 'abcd',
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      attribution: '&copy; OpenStreetMap contributors',
       maxZoom: 19,
     }).addTo(map)
 
@@ -114,7 +113,7 @@ export const HotspotMapSimulator: React.FC<HotspotMapSimulatorProps> = ({
       const bounds = L.latLngBounds(
         filteredClusters.map((c) => [c.latitude, c.longitude] as [number, number])
       )
-      map.fitBounds(bounds.pad(0.18), { maxZoom: 13 })
+      map.fitBounds(bounds.pad(0.12), { maxZoom: 13 })
     }
   }, [filteredClusters])
 

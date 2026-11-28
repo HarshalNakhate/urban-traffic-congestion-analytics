@@ -153,11 +153,25 @@ def build_folium_map(clustered_df: pd.DataFrame, clusters_summary: list[dict]) -
         control_scale=True,
     )
     folium.TileLayer(
-        tiles="https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png",
-        attr="&copy; OpenStreetMap contributors &copy; CARTO",
-        name="CartoDB Dark Matter",
+        tiles="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+        attr="&copy; OpenStreetMap contributors",
+        name="OpenStreetMap Dark",
         control=False,
     ).add_to(nyc_map)
+
+    nyc_map.get_root().header.add_child(
+        folium.Element(
+            """
+            <style>
+              html, body { background: #0B0E14; }
+              .leaflet-container { background: #0B0E14 !important; }
+              .leaflet-tile-pane {
+                filter: invert(100%) hue-rotate(180deg) brightness(95%) contrast(90%);
+              }
+            </style>
+            """
+        )
+    )
 
     # Weighted density heat layer
     heat_data = [
@@ -206,6 +220,10 @@ def build_folium_map(clustered_df: pd.DataFrame, clusters_summary: list[dict]) -
         ).add_to(cluster_layer)
 
     cluster_layer.add_to(nyc_map)
+    if clusters_summary:
+        lats = [c["latitude"] for c in clusters_summary]
+        lons = [c["longitude"] for c in clusters_summary]
+        nyc_map.fit_bounds([[min(lats), min(lons)], [max(lats), max(lons)]], padding=(30, 30))
     folium.LayerControl(collapsed=False).add_to(nyc_map)
 
     out_path = REPORTS_DIR / "hotspot_map.html"
