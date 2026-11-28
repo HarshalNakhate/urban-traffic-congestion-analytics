@@ -1,0 +1,4479 @@
+{
+  "metadata": {
+    "today_date": "2026-11-28",
+    "yesterday_date": "2026-11-27",
+    "date_range_start": "2025-11-29",
+    "date_range_end": "2026-11-28",
+    "total_traffic_records": 87600,
+    "total_incidents": 1850,
+    "severe_fatal_rate_pct": 21.2,
+    "avg_citywide_congestion": 44.7,
+    "top_risk_corridor": "Atlantic Ave",
+    "anomalies_count": 30
+  },
+  "timeline_24h": [
+    {
+      "hour": 0,
+      "label": "12AM",
+      "today": 15.0,
+      "yesterday": 18.9,
+      "today_by_borough": {
+        "Bronx": 10.9,
+        "Brooklyn": 16.4,
+        "Manhattan": 17.5,
+        "Queens": 14.6,
+        "Staten Island": 13.3
+      },
+      "yesterday_by_borough": {
+        "Bronx": 19.3,
+        "Brooklyn": 19.1,
+        "Manhattan": 21.8,
+        "Queens": 15.2,
+        "Staten Island": 16.6
+      }
+    },
+    {
+      "hour": 1,
+      "label": "1AM",
+      "today": 12.9,
+      "yesterday": 14.1,
+      "today_by_borough": {
+        "Bronx": 7.8,
+        "Brooklyn": 14.1,
+        "Manhattan": 12.2,
+        "Queens": 20.4,
+        "Staten Island": 8.2
+      },
+      "yesterday_by_borough": {
+        "Bronx": 9.1,
+        "Brooklyn": 15.4,
+        "Manhattan": 19.0,
+        "Queens": 14.4,
+        "Staten Island": 6.2
+      }
+    },
+    {
+      "hour": 2,
+      "label": "2AM",
+      "today": 9.5,
+      "yesterday": 12.2,
+      "today_by_borough": {
+        "Bronx": 12.4,
+        "Brooklyn": 7.2,
+        "Manhattan": 8.8,
+        "Queens": 8.7,
+        "Staten Island": 11.8
+      },
+      "yesterday_by_borough": {
+        "Bronx": 9.5,
+        "Brooklyn": 13.4,
+        "Manhattan": 14.1,
+        "Queens": 9.5,
+        "Staten Island": 15.2
+      }
+    },
+    {
+      "hour": 3,
+      "label": "3AM",
+      "today": 9.8,
+      "yesterday": 13.4,
+      "today_by_borough": {
+        "Bronx": 10.5,
+        "Brooklyn": 14.5,
+        "Manhattan": 8.7,
+        "Queens": 9.1,
+        "Staten Island": 4.0
+      },
+      "yesterday_by_borough": {
+        "Bronx": 13.5,
+        "Brooklyn": 13.8,
+        "Manhattan": 13.3,
+        "Queens": 12.4,
+        "Staten Island": 15.2
+      }
+    },
+    {
+      "hour": 4,
+      "label": "4AM",
+      "today": 11.8,
+      "yesterday": 16.8,
+      "today_by_borough": {
+        "Bronx": 9.2,
+        "Brooklyn": 12.3,
+        "Manhattan": 11.9,
+        "Queens": 14.1,
+        "Staten Island": 10.8
+      },
+      "yesterday_by_borough": {
+        "Bronx": 18.4,
+        "Brooklyn": 19.1,
+        "Manhattan": 15.9,
+        "Queens": 15.5,
+        "Staten Island": 14.6
+      }
+    },
+    {
+      "hour": 5,
+      "label": "5AM",
+      "today": 12.1,
+      "yesterday": 29.8,
+      "today_by_borough": {
+        "Bronx": 10.3,
+        "Brooklyn": 9.8,
+        "Manhattan": 14.6,
+        "Queens": 12.5,
+        "Staten Island": 11.6
+      },
+      "yesterday_by_borough": {
+        "Bronx": 28.7,
+        "Brooklyn": 28.2,
+        "Manhattan": 31.5,
+        "Queens": 33.0,
+        "Staten Island": 24.2
+      }
+    },
+    {
+      "hour": 6,
+      "label": "6AM",
+      "today": 16.3,
+      "yesterday": 42.2,
+      "today_by_borough": {
+        "Bronx": 17.6,
+        "Brooklyn": 13.7,
+        "Manhattan": 16.7,
+        "Queens": 18.3,
+        "Staten Island": 13.9
+      },
+      "yesterday_by_borough": {
+        "Bronx": 38.4,
+        "Brooklyn": 42.5,
+        "Manhattan": 47.6,
+        "Queens": 43.4,
+        "Staten Island": 30.5
+      }
+    },
+    {
+      "hour": 7,
+      "label": "7AM",
+      "today": 21.8,
+      "yesterday": 74.4,
+      "today_by_borough": {
+        "Bronx": 23.4,
+        "Brooklyn": 19.9,
+        "Manhattan": 25.0,
+        "Queens": 19.5,
+        "Staten Island": 17.6
+      },
+      "yesterday_by_borough": {
+        "Bronx": 69.7,
+        "Brooklyn": 74.1,
+        "Manhattan": 84.2,
+        "Queens": 76.8,
+        "Staten Island": 50.7
+      }
+    },
+    {
+      "hour": 8,
+      "label": "8AM",
+      "today": 29.8,
+      "yesterday": 83.0,
+      "today_by_borough": {
+        "Bronx": 31.6,
+        "Brooklyn": 25.5,
+        "Manhattan": 30.8,
+        "Queens": 31.6,
+        "Staten Island": 28.7
+      },
+      "yesterday_by_borough": {
+        "Bronx": 81.3,
+        "Brooklyn": 80.4,
+        "Manhattan": 93.9,
+        "Queens": 81.8,
+        "Staten Island": 61.2
+      }
+    },
+    {
+      "hour": 9,
+      "label": "9AM",
+      "today": 34.2,
+      "yesterday": 75.1,
+      "today_by_borough": {
+        "Bronx": 32.1,
+        "Brooklyn": 31.6,
+        "Manhattan": 39.2,
+        "Queens": 32.9,
+        "Staten Island": 30.7
+      },
+      "yesterday_by_borough": {
+        "Bronx": 72.0,
+        "Brooklyn": 81.0,
+        "Manhattan": 78.6,
+        "Queens": 74.1,
+        "Staten Island": 60.7
+      }
+    },
+    {
+      "hour": 10,
+      "label": "10AM",
+      "today": 40.7,
+      "yesterday": 58.3,
+      "today_by_borough": {
+        "Bronx": 37.4,
+        "Brooklyn": 43.2,
+        "Manhattan": 43.6,
+        "Queens": 39.4,
+        "Staten Island": 36.4
+      },
+      "yesterday_by_borough": {
+        "Bronx": 54.6,
+        "Brooklyn": 58.0,
+        "Manhattan": 62.9,
+        "Queens": 60.6,
+        "Staten Island": 47.6
+      }
+    },
+    {
+      "hour": 11,
+      "label": "11AM",
+      "today": 45.1,
+      "yesterday": 52.2,
+      "today_by_borough": {
+        "Bronx": 45.3,
+        "Brooklyn": 46.3,
+        "Manhattan": 50.1,
+        "Queens": 40.5,
+        "Staten Island": 36.4
+      },
+      "yesterday_by_borough": {
+        "Bronx": 51.1,
+        "Brooklyn": 53.8,
+        "Manhattan": 55.1,
+        "Queens": 55.7,
+        "Staten Island": 35.4
+      }
+    },
+    {
+      "hour": 12,
+      "label": "12PM",
+      "today": 48.6,
+      "yesterday": 56.1,
+      "today_by_borough": {
+        "Bronx": 51.9,
+        "Brooklyn": 46.1,
+        "Manhattan": 52.6,
+        "Queens": 45.1,
+        "Staten Island": 41.4
+      },
+      "yesterday_by_borough": {
+        "Bronx": 54.7,
+        "Brooklyn": 56.4,
+        "Manhattan": 63.2,
+        "Queens": 56.0,
+        "Staten Island": 37.2
+      }
+    },
+    {
+      "hour": 13,
+      "label": "1PM",
+      "today": 49.3,
+      "yesterday": 53.8,
+      "today_by_borough": {
+        "Bronx": 44.9,
+        "Brooklyn": 44.7,
+        "Manhattan": 57.0,
+        "Queens": 51.6,
+        "Staten Island": 40.0
+      },
+      "yesterday_by_borough": {
+        "Bronx": 51.9,
+        "Brooklyn": 59.2,
+        "Manhattan": 60.8,
+        "Queens": 47.8,
+        "Staten Island": 38.1
+      }
+    },
+    {
+      "hour": 14,
+      "label": "2PM",
+      "today": 50.5,
+      "yesterday": 59.1,
+      "today_by_borough": {
+        "Bronx": 48.9,
+        "Brooklyn": 45.5,
+        "Manhattan": 60.2,
+        "Queens": 48.9,
+        "Staten Island": 38.3
+      },
+      "yesterday_by_borough": {
+        "Bronx": 60.9,
+        "Brooklyn": 62.2,
+        "Manhattan": 65.0,
+        "Queens": 57.0,
+        "Staten Island": 36.1
+      }
+    },
+    {
+      "hour": 15,
+      "label": "3PM",
+      "today": 51.8,
+      "yesterday": 67.2,
+      "today_by_borough": {
+        "Bronx": 46.5,
+        "Brooklyn": 56.0,
+        "Manhattan": 57.5,
+        "Queens": 49.6,
+        "Staten Island": 41.4
+      },
+      "yesterday_by_borough": {
+        "Bronx": 68.0,
+        "Brooklyn": 67.1,
+        "Manhattan": 75.8,
+        "Queens": 63.3,
+        "Staten Island": 48.4
+      }
+    },
+    {
+      "hour": 16,
+      "label": "4PM",
+      "today": 49.8,
+      "yesterday": 83.3,
+      "today_by_borough": {
+        "Bronx": 49.3,
+        "Brooklyn": 47.1,
+        "Manhattan": 56.8,
+        "Queens": 49.8,
+        "Staten Island": 35.5
+      },
+      "yesterday_by_borough": {
+        "Bronx": 78.3,
+        "Brooklyn": 84.8,
+        "Manhattan": 90.8,
+        "Queens": 85.4,
+        "Staten Island": 63.5
+      }
+    },
+    {
+      "hour": 17,
+      "label": "5PM",
+      "today": 47.2,
+      "yesterday": 87.7,
+      "today_by_borough": {
+        "Bronx": 49.0,
+        "Brooklyn": 43.6,
+        "Manhattan": 50.4,
+        "Queens": 47.7,
+        "Staten Island": 40.1
+      },
+      "yesterday_by_borough": {
+        "Bronx": 88.1,
+        "Brooklyn": 86.7,
+        "Manhattan": 98.5,
+        "Queens": 88.3,
+        "Staten Island": 55.6
+      }
+    },
+    {
+      "hour": 18,
+      "label": "6PM",
+      "today": 43.6,
+      "yesterday": 86.8,
+      "today_by_borough": {
+        "Bronx": 41.1,
+        "Brooklyn": 45.3,
+        "Manhattan": 46.9,
+        "Queens": 47.6,
+        "Staten Island": 27.8
+      },
+      "yesterday_by_borough": {
+        "Bronx": 84.2,
+        "Brooklyn": 91.5,
+        "Manhattan": 94.6,
+        "Queens": 84.2,
+        "Staten Island": 65.0
+      }
+    },
+    {
+      "hour": 19,
+      "label": "7PM",
+      "today": 39.7,
+      "yesterday": 76.6,
+      "today_by_borough": {
+        "Bronx": 38.9,
+        "Brooklyn": 37.5,
+        "Manhattan": 45.7,
+        "Queens": 39.3,
+        "Staten Island": 28.9
+      },
+      "yesterday_by_borough": {
+        "Bronx": 77.5,
+        "Brooklyn": 76.3,
+        "Manhattan": 83.8,
+        "Queens": 72.4,
+        "Staten Island": 62.6
+      }
+    },
+    {
+      "hour": 20,
+      "label": "8PM",
+      "today": 33.9,
+      "yesterday": 56.1,
+      "today_by_borough": {
+        "Bronx": 33.1,
+        "Brooklyn": 35.3,
+        "Manhattan": 37.3,
+        "Queens": 33.7,
+        "Staten Island": 23.3
+      },
+      "yesterday_by_borough": {
+        "Bronx": 50.4,
+        "Brooklyn": 58.5,
+        "Manhattan": 63.9,
+        "Queens": 52.5,
+        "Staten Island": 46.1
+      }
+    },
+    {
+      "hour": 21,
+      "label": "9PM",
+      "today": 30.4,
+      "yesterday": 43.7,
+      "today_by_borough": {
+        "Bronx": 29.7,
+        "Brooklyn": 29.5,
+        "Manhattan": 31.9,
+        "Queens": 29.1,
+        "Staten Island": 31.5
+      },
+      "yesterday_by_borough": {
+        "Bronx": 39.7,
+        "Brooklyn": 43.5,
+        "Manhattan": 51.7,
+        "Queens": 40.4,
+        "Staten Island": 34.3
+      }
+    },
+    {
+      "hour": 22,
+      "label": "10PM",
+      "today": 21.9,
+      "yesterday": 32.5,
+      "today_by_borough": {
+        "Bronx": 22.8,
+        "Brooklyn": 23.7,
+        "Manhattan": 22.9,
+        "Queens": 20.9,
+        "Staten Island": 15.2
+      },
+      "yesterday_by_borough": {
+        "Bronx": 30.3,
+        "Brooklyn": 31.8,
+        "Manhattan": 39.4,
+        "Queens": 28.6,
+        "Staten Island": 25.4
+      }
+    },
+    {
+      "hour": 23,
+      "label": "11PM",
+      "today": 18.6,
+      "yesterday": 23.5,
+      "today_by_borough": {
+        "Bronx": 20.3,
+        "Brooklyn": 20.0,
+        "Manhattan": 21.0,
+        "Queens": 14.4,
+        "Staten Island": 14.0
+      },
+      "yesterday_by_borough": {
+        "Bronx": 22.6,
+        "Brooklyn": 25.8,
+        "Manhattan": 28.7,
+        "Queens": 14.9,
+        "Staten Island": 22.1
+      }
+    }
+  ],
+  "borough_congestion": [
+    {
+      "borough": "Manhattan",
+      "color": "#EF4444",
+      "avg_congestion": 49.4,
+      "peak_congestion": 75.1,
+      "offpeak_congestion": 38.8,
+      "peak_delta": 36.4,
+      "avg_speed_mph": 20.9,
+      "hourly_avg": {
+        "0": 17.7,
+        "1": 15.1,
+        "2": 13.3,
+        "3": 13.6,
+        "4": 16.6,
+        "5": 25.1,
+        "6": 39.2,
+        "7": 66.3,
+        "8": 74.9,
+        "9": 69.4,
+        "10": 56.8,
+        "11": 56.4,
+        "12": 59.2,
+        "13": 59.3,
+        "14": 62.5,
+        "15": 68.9,
+        "16": 79.1,
+        "17": 83.7,
+        "18": 81.0,
+        "19": 71.4,
+        "20": 55.0,
+        "21": 42.8,
+        "22": 33.5,
+        "23": 23.9
+      }
+    },
+    {
+      "borough": "Brooklyn",
+      "color": "#F97316",
+      "avg_congestion": 44.9,
+      "peak_congestion": 68.6,
+      "offpeak_congestion": 35.2,
+      "peak_delta": 33.5,
+      "avg_speed_mph": 18.3,
+      "hourly_avg": {
+        "0": 16.1,
+        "1": 13.8,
+        "2": 12.3,
+        "3": 12.4,
+        "4": 15.3,
+        "5": 22.6,
+        "6": 35.7,
+        "7": 59.8,
+        "8": 68.5,
+        "9": 63.1,
+        "10": 51.5,
+        "11": 51.2,
+        "12": 53.8,
+        "13": 53.6,
+        "14": 56.4,
+        "15": 62.7,
+        "16": 72.0,
+        "17": 78.1,
+        "18": 74.5,
+        "19": 64.4,
+        "20": 49.8,
+        "21": 38.9,
+        "22": 30.2,
+        "23": 21.6
+      }
+    },
+    {
+      "borough": "Queens",
+      "color": "#EAB308",
+      "avg_congestion": 44.0,
+      "peak_congestion": 67.3,
+      "offpeak_congestion": 34.4,
+      "peak_delta": 32.9,
+      "avg_speed_mph": 18.4,
+      "hourly_avg": {
+        "0": 15.6,
+        "1": 13.3,
+        "2": 12.0,
+        "3": 11.8,
+        "4": 14.8,
+        "5": 22.4,
+        "6": 34.9,
+        "7": 58.5,
+        "8": 67.3,
+        "9": 61.8,
+        "10": 50.6,
+        "11": 49.9,
+        "12": 52.5,
+        "13": 52.6,
+        "14": 55.5,
+        "15": 61.2,
+        "16": 70.4,
+        "17": 76.3,
+        "18": 73.0,
+        "19": 63.5,
+        "20": 48.6,
+        "21": 37.9,
+        "22": 29.7,
+        "23": 21.3
+      }
+    },
+    {
+      "borough": "Bronx",
+      "color": "#A855F7",
+      "avg_congestion": 43.7,
+      "peak_congestion": 66.7,
+      "offpeak_congestion": 34.2,
+      "peak_delta": 32.5,
+      "avg_speed_mph": 18.5,
+      "hourly_avg": {
+        "0": 15.5,
+        "1": 13.4,
+        "2": 11.7,
+        "3": 12.1,
+        "4": 14.7,
+        "5": 22.1,
+        "6": 34.7,
+        "7": 58.3,
+        "8": 66.6,
+        "9": 61.4,
+        "10": 50.0,
+        "11": 49.8,
+        "12": 52.1,
+        "13": 52.2,
+        "14": 54.9,
+        "15": 60.8,
+        "16": 69.8,
+        "17": 75.5,
+        "18": 72.1,
+        "19": 62.9,
+        "20": 48.5,
+        "21": 38.1,
+        "22": 29.7,
+        "23": 21.2
+      }
+    },
+    {
+      "borough": "Staten Island",
+      "color": "#38BDF8",
+      "avg_congestion": 34.0,
+      "peak_congestion": 52.1,
+      "offpeak_congestion": 26.6,
+      "peak_delta": 25.5,
+      "avg_speed_mph": 28.5,
+      "hourly_avg": {
+        "0": 12.7,
+        "1": 10.4,
+        "2": 9.4,
+        "3": 9.4,
+        "4": 11.5,
+        "5": 17.0,
+        "6": 26.9,
+        "7": 45.3,
+        "8": 52.0,
+        "9": 47.9,
+        "10": 38.7,
+        "11": 38.2,
+        "12": 40.9,
+        "13": 40.4,
+        "14": 42.9,
+        "15": 47.1,
+        "16": 54.3,
+        "17": 59.2,
+        "18": 56.7,
+        "19": 49.4,
+        "20": 38.0,
+        "21": 29.1,
+        "22": 22.9,
+        "23": 16.3
+      }
+    }
+  ],
+  "weekly_heatmap": {
+    "All": [
+      {
+        "day": "Mon",
+        "hours": [
+          15.6,
+          13.6,
+          12.2,
+          12.9,
+          16.1,
+          25.5,
+          40.4,
+          71.1,
+          79.2,
+          70.0,
+          52.8,
+          50.5,
+          52.6,
+          52.2,
+          55.5,
+          63.6,
+          77.2,
+          85.2,
+          81.8,
+          71.1,
+          52.6,
+          40.8,
+          31.1,
+          21.7
+        ]
+      },
+      {
+        "day": "Tue",
+        "hours": [
+          16.2,
+          14.2,
+          12.5,
+          13.2,
+          16.6,
+          26.6,
+          42.1,
+          73.6,
+          82.7,
+          72.8,
+          55.0,
+          52.7,
+          55.1,
+          54.5,
+          57.5,
+          66.4,
+          80.1,
+          88.5,
+          84.9,
+          73.6,
+          55.1,
+          42.4,
+          32.5,
+          22.2
+        ]
+      },
+      {
+        "day": "Wed",
+        "hours": [
+          16.4,
+          14.0,
+          13.1,
+          13.3,
+          17.6,
+          26.7,
+          43.6,
+          75.4,
+          84.2,
+          74.4,
+          56.2,
+          53.6,
+          56.1,
+          55.3,
+          59.2,
+          67.6,
+          81.6,
+          89.3,
+          86.4,
+          75.4,
+          56.1,
+          43.1,
+          33.2,
+          22.9
+        ]
+      },
+      {
+        "day": "Thu",
+        "hours": [
+          17.1,
+          14.2,
+          13.0,
+          13.5,
+          17.4,
+          26.7,
+          43.9,
+          75.6,
+          85.6,
+          75.4,
+          56.5,
+          54.2,
+          56.6,
+          55.8,
+          59.1,
+          68.3,
+          82.3,
+          90.5,
+          87.4,
+          76.1,
+          56.6,
+          43.5,
+          33.4,
+          23.6
+        ]
+      },
+      {
+        "day": "Fri",
+        "hours": [
+          17.5,
+          14.6,
+          13.5,
+          14.0,
+          18.0,
+          27.9,
+          44.8,
+          78.3,
+          87.3,
+          77.5,
+          58.5,
+          55.4,
+          58.3,
+          57.5,
+          61.2,
+          70.4,
+          84.6,
+          92.3,
+          89.4,
+          77.8,
+          58.6,
+          44.5,
+          34.2,
+          23.8
+        ]
+      },
+      {
+        "day": "Sat",
+        "hours": [
+          15.6,
+          13.2,
+          10.7,
+          10.0,
+          10.5,
+          13.1,
+          17.9,
+          23.4,
+          31.2,
+          37.4,
+          42.1,
+          47.3,
+          50.2,
+          52.1,
+          53.3,
+          52.6,
+          50.3,
+          49.8,
+          46.4,
+          41.1,
+          36.2,
+          29.9,
+          25.0,
+          19.5
+        ]
+      },
+      {
+        "day": "Sun",
+        "hours": [
+          13.9,
+          12.0,
+          9.8,
+          9.0,
+          9.5,
+          12.2,
+          16.2,
+          21.4,
+          27.7,
+          33.2,
+          38.4,
+          42.9,
+          45.7,
+          47.3,
+          48.7,
+          47.6,
+          45.6,
+          44.1,
+          41.4,
+          37.1,
+          32.9,
+          27.1,
+          22.4,
+          17.8
+        ]
+      }
+    ],
+    "Manhattan": [
+      {
+        "day": "Mon",
+        "hours": [
+          17.2,
+          14.4,
+          13.6,
+          14.3,
+          17.9,
+          28.0,
+          44.7,
+          78.5,
+          87.6,
+          77.5,
+          58.6,
+          55.8,
+          58.3,
+          58.0,
+          61.2,
+          70.4,
+          85.0,
+          93.6,
+          90.1,
+          78.4,
+          58.1,
+          45.1,
+          34.7,
+          23.7
+        ]
+      },
+      {
+        "day": "Tue",
+        "hours": [
+          17.8,
+          15.8,
+          13.5,
+          14.7,
+          17.8,
+          29.4,
+          46.7,
+          81.7,
+          91.0,
+          80.4,
+          60.8,
+          58.1,
+          60.5,
+          60.3,
+          63.5,
+          73.5,
+          88.3,
+          96.3,
+          93.2,
+          81.6,
+          60.7,
+          46.5,
+          36.0,
+          24.9
+        ]
+      },
+      {
+        "day": "Wed",
+        "hours": [
+          18.3,
+          15.9,
+          14.3,
+          15.0,
+          19.3,
+          29.8,
+          47.8,
+          83.4,
+          92.4,
+          82.3,
+          62.5,
+          59.8,
+          62.4,
+          61.1,
+          65.2,
+          75.0,
+          90.1,
+          97.0,
+          94.8,
+          83.2,
+          62.3,
+          48.1,
+          36.9,
+          25.0
+        ]
+      },
+      {
+        "day": "Thu",
+        "hours": [
+          19.0,
+          15.7,
+          14.4,
+          14.7,
+          19.0,
+          29.5,
+          48.1,
+          84.1,
+          93.9,
+          83.1,
+          62.4,
+          60.0,
+          62.8,
+          61.8,
+          65.3,
+          75.4,
+          91.1,
+          97.6,
+          95.6,
+          83.9,
+          62.6,
+          48.7,
+          37.2,
+          26.0
+        ]
+      },
+      {
+        "day": "Fri",
+        "hours": [
+          19.8,
+          16.0,
+          14.9,
+          15.5,
+          19.4,
+          31.5,
+          49.8,
+          86.7,
+          95.2,
+          85.3,
+          64.2,
+          61.4,
+          64.6,
+          63.2,
+          68.2,
+          77.8,
+          93.3,
+          98.5,
+          96.8,
+          86.0,
+          64.7,
+          48.7,
+          37.9,
+          26.7
+        ]
+      },
+      {
+        "day": "Sat",
+        "hours": [
+          17.3,
+          14.5,
+          11.2,
+          10.9,
+          11.8,
+          14.3,
+          19.6,
+          26.6,
+          34.7,
+          41.6,
+          46.5,
+          52.4,
+          55.4,
+          58.2,
+          59.4,
+          57.9,
+          55.7,
+          55.0,
+          51.2,
+          46.1,
+          40.3,
+          32.9,
+          27.5,
+          21.2
+        ]
+      },
+      {
+        "day": "Sun",
+        "hours": [
+          14.8,
+          13.3,
+          10.9,
+          10.2,
+          10.8,
+          13.2,
+          18.4,
+          23.8,
+          30.4,
+          36.0,
+          42.8,
+          47.3,
+          50.1,
+          52.7,
+          54.5,
+          52.5,
+          50.7,
+          48.4,
+          46.0,
+          41.1,
+          36.4,
+          30.0,
+          24.6,
+          19.6
+        ]
+      }
+    ],
+    "Brooklyn": [
+      {
+        "day": "Mon",
+        "hours": [
+          15.6,
+          13.7,
+          11.8,
+          12.9,
+          16.0,
+          25.9,
+          40.0,
+          71.1,
+          80.0,
+          70.1,
+          52.6,
+          51.0,
+          52.7,
+          52.7,
+          56.1,
+          63.4,
+          77.2,
+          85.9,
+          81.7,
+          70.8,
+          53.4,
+          41.0,
+          30.7,
+          21.7
+        ]
+      },
+      {
+        "day": "Tue",
+        "hours": [
+          16.5,
+          14.7,
+          12.8,
+          13.8,
+          17.1,
+          26.8,
+          42.1,
+          74.2,
+          83.0,
+          73.0,
+          55.3,
+          53.1,
+          55.9,
+          54.7,
+          57.2,
+          67.0,
+          80.7,
+          89.8,
+          85.4,
+          73.2,
+          55.2,
+          42.8,
+          32.5,
+          22.0
+        ]
+      },
+      {
+        "day": "Wed",
+        "hours": [
+          16.9,
+          13.8,
+          13.1,
+          13.6,
+          17.8,
+          26.5,
+          43.7,
+          76.0,
+          84.5,
+          74.8,
+          56.5,
+          53.5,
+          56.4,
+          54.8,
+          58.9,
+          67.9,
+          82.6,
+          90.5,
+          86.8,
+          75.6,
+          56.1,
+          43.2,
+          33.7,
+          22.9
+        ]
+      },
+      {
+        "day": "Thu",
+        "hours": [
+          16.7,
+          14.3,
+          13.7,
+          13.4,
+          18.2,
+          26.3,
+          44.5,
+          75.6,
+          85.3,
+          75.4,
+          56.6,
+          54.4,
+          56.6,
+          55.5,
+          59.2,
+          68.9,
+          82.7,
+          92.2,
+          88.9,
+          76.9,
+          56.5,
+          44.0,
+          33.2,
+          24.1
+        ]
+      },
+      {
+        "day": "Fri",
+        "hours": [
+          17.9,
+          14.6,
+          13.6,
+          14.2,
+          18.4,
+          27.6,
+          44.6,
+          78.5,
+          88.3,
+          78.3,
+          59.3,
+          55.7,
+          58.1,
+          58.2,
+          60.8,
+          70.6,
+          85.0,
+          94.4,
+          91.3,
+          77.5,
+          58.4,
+          45.2,
+          34.5,
+          23.7
+        ]
+      },
+      {
+        "day": "Sat",
+        "hours": [
+          15.2,
+          13.2,
+          11.2,
+          10.3,
+          10.5,
+          13.3,
+          18.7,
+          23.2,
+          31.2,
+          37.4,
+          42.0,
+          47.6,
+          50.9,
+          51.8,
+          53.5,
+          52.7,
+          50.8,
+          49.9,
+          46.8,
+          40.9,
+          36.1,
+          29.7,
+          24.6,
+          19.4
+        ]
+      },
+      {
+        "day": "Sun",
+        "hours": [
+          13.9,
+          12.1,
+          9.7,
+          8.7,
+          9.2,
+          12.1,
+          16.4,
+          20.8,
+          28.0,
+          33.5,
+          38.2,
+          43.4,
+          46.2,
+          47.7,
+          48.8,
+          48.3,
+          45.5,
+          45.0,
+          41.3,
+          36.6,
+          33.2,
+          26.5,
+          22.1,
+          17.5
+        ]
+      }
+    ],
+    "Queens": [
+      {
+        "day": "Mon",
+        "hours": [
+          15.8,
+          13.4,
+          12.0,
+          12.7,
+          15.4,
+          24.7,
+          40.5,
+          69.6,
+          78.4,
+          69.5,
+          52.2,
+          49.6,
+          52.0,
+          50.7,
+          54.8,
+          62.5,
+          76.5,
+          84.3,
+          80.5,
+          71.0,
+          51.1,
+          40.1,
+          30.6,
+          21.3
+        ]
+      },
+      {
+        "day": "Tue",
+        "hours": [
+          15.6,
+          13.8,
+          12.5,
+          12.9,
+          16.3,
+          26.4,
+          41.7,
+          72.0,
+          81.1,
+          71.4,
+          54.6,
+          51.5,
+          53.7,
+          53.5,
+          56.5,
+          65.5,
+          78.5,
+          87.7,
+          84.0,
+          72.3,
+          53.7,
+          42.0,
+          32.0,
+          21.5
+        ]
+      },
+      {
+        "day": "Wed",
+        "hours": [
+          15.3,
+          13.1,
+          12.8,
+          12.4,
+          17.1,
+          26.2,
+          42.9,
+          73.2,
+          83.6,
+          72.9,
+          55.5,
+          52.9,
+          54.6,
+          55.2,
+          58.1,
+          66.6,
+          80.0,
+          88.7,
+          85.3,
+          73.9,
+          55.5,
+          41.8,
+          32.6,
+          23.4
+        ]
+      },
+      {
+        "day": "Thu",
+        "hours": [
+          16.8,
+          13.5,
+          12.8,
+          13.4,
+          16.5,
+          26.9,
+          43.1,
+          74.4,
+          85.5,
+          73.7,
+          55.1,
+          53.6,
+          55.4,
+          54.7,
+          57.8,
+          66.8,
+          80.5,
+          90.3,
+          85.9,
+          74.5,
+          55.4,
+          42.0,
+          32.7,
+          23.0
+        ]
+      },
+      {
+        "day": "Fri",
+        "hours": [
+          16.5,
+          14.6,
+          13.3,
+          13.0,
+          18.8,
+          27.8,
+          43.7,
+          77.1,
+          85.8,
+          76.5,
+          57.6,
+          54.4,
+          57.4,
+          56.8,
+          60.8,
+          69.3,
+          83.1,
+          92.1,
+          89.0,
+          77.0,
+          58.0,
+          43.4,
+          33.6,
+          23.2
+        ]
+      },
+      {
+        "day": "Sat",
+        "hours": [
+          16.0,
+          13.2,
+          10.8,
+          9.8,
+          10.2,
+          12.9,
+          17.7,
+          22.4,
+          30.6,
+          36.1,
+          41.6,
+          46.1,
+          49.4,
+          51.5,
+          52.2,
+          51.9,
+          49.8,
+          48.8,
+          45.8,
+          40.0,
+          35.3,
+          28.7,
+          24.4,
+          19.2
+        ]
+      },
+      {
+        "day": "Sun",
+        "hours": [
+          13.5,
+          11.7,
+          9.5,
+          8.3,
+          9.4,
+          12.3,
+          15.3,
+          21.3,
+          27.2,
+          33.1,
+          38.1,
+          41.6,
+          45.0,
+          46.2,
+          48.1,
+          46.3,
+          44.9,
+          43.1,
+          41.0,
+          36.6,
+          31.8,
+          27.3,
+          22.1,
+          17.7
+        ]
+      }
+    ],
+    "Bronx": [
+      {
+        "day": "Mon",
+        "hours": [
+          14.8,
+          13.6,
+          11.8,
+          12.1,
+          16.0,
+          25.1,
+          39.1,
+          69.6,
+          76.6,
+          67.8,
+          51.4,
+          49.1,
+          51.1,
+          51.4,
+          53.8,
+          62.1,
+          75.6,
+          83.0,
+          80.3,
+          68.8,
+          51.4,
+          39.9,
+          30.6,
+          21.2
+        ]
+      },
+      {
+        "day": "Tue",
+        "hours": [
+          15.5,
+          13.5,
+          11.9,
+          12.9,
+          16.5,
+          25.7,
+          40.9,
+          71.8,
+          81.2,
+          71.8,
+          53.5,
+          51.9,
+          54.0,
+          52.8,
+          56.8,
+          64.3,
+          78.7,
+          87.2,
+          83.0,
+          71.5,
+          54.0,
+          41.8,
+          32.0,
+          21.7
+        ]
+      },
+      {
+        "day": "Wed",
+        "hours": [
+          16.4,
+          13.9,
+          13.2,
+          13.4,
+          17.3,
+          26.4,
+          42.7,
+          73.7,
+          82.2,
+          72.3,
+          54.2,
+          51.9,
+          54.2,
+          54.1,
+          58.4,
+          65.5,
+          79.5,
+          87.1,
+          84.9,
+          73.8,
+          54.2,
+          42.4,
+          31.9,
+          22.4
+        ]
+      },
+      {
+        "day": "Thu",
+        "hours": [
+          16.8,
+          13.9,
+          12.4,
+          13.5,
+          16.6,
+          26.1,
+          43.1,
+          73.5,
+          83.5,
+          74.1,
+          55.4,
+          53.3,
+          55.4,
+          54.9,
+          58.0,
+          67.2,
+          80.2,
+          89.1,
+          85.3,
+          74.3,
+          55.4,
+          42.8,
+          32.6,
+          22.7
+        ]
+      },
+      {
+        "day": "Fri",
+        "hours": [
+          16.5,
+          14.5,
+          12.9,
+          13.7,
+          17.1,
+          26.6,
+          43.8,
+          76.2,
+          86.0,
+          75.5,
+          56.7,
+          54.4,
+          57.0,
+          56.0,
+          59.0,
+          68.7,
+          82.7,
+          91.0,
+          87.1,
+          76.1,
+          57.2,
+          44.0,
+          33.2,
+          23.6
+        ]
+      },
+      {
+        "day": "Sat",
+        "hours": [
+          14.6,
+          13.0,
+          10.4,
+          9.8,
+          9.7,
+          12.7,
+          17.4,
+          22.9,
+          30.2,
+          36.4,
+          41.5,
+          46.4,
+          48.4,
+          50.2,
+          51.8,
+          51.7,
+          48.5,
+          48.8,
+          44.5,
+          39.9,
+          35.5,
+          29.6,
+          25.2,
+          19.3
+        ]
+      },
+      {
+        "day": "Sun",
+        "hours": [
+          14.0,
+          11.5,
+          9.5,
+          9.1,
+          9.5,
+          12.0,
+          16.4,
+          20.7,
+          27.2,
+          32.4,
+          37.6,
+          41.9,
+          44.8,
+          45.9,
+          46.2,
+          46.5,
+          43.8,
+          43.1,
+          39.9,
+          36.4,
+          32.1,
+          26.3,
+          22.2,
+          17.4
+        ]
+      }
+    ],
+    "Staten Island": [
+      {
+        "day": "Mon",
+        "hours": [
+          12.4,
+          10.8,
+          9.4,
+          10.2,
+          12.3,
+          19.6,
+          31.1,
+          54.9,
+          58.8,
+          52.4,
+          39.7,
+          38.5,
+          39.6,
+          38.6,
+          42.1,
+          49.1,
+          58.3,
+          64.7,
+          62.9,
+          54.1,
+          39.9,
+          30.9,
+          23.5,
+          17.0
+        ]
+      },
+      {
+        "day": "Tue",
+        "hours": [
+          13.3,
+          10.4,
+          9.6,
+          8.7,
+          12.4,
+          19.6,
+          31.8,
+          54.6,
+          62.9,
+          55.0,
+          41.3,
+          39.3,
+          42.2,
+          41.7,
+          43.6,
+          50.1,
+          60.4,
+          66.4,
+          64.9,
+          57.2,
+          42.9,
+          31.7,
+          24.2,
+          16.9
+        ]
+      },
+      {
+        "day": "Wed",
+        "hours": [
+          11.9,
+          10.3,
+          10.6,
+          9.8,
+          13.1,
+          19.9,
+          34.4,
+          57.8,
+          64.5,
+          56.8,
+          42.2,
+          39.8,
+          43.2,
+          42.0,
+          45.6,
+          51.1,
+          61.1,
+          69.2,
+          66.2,
+          58.0,
+          42.6,
+          31.7,
+          24.8,
+          16.8
+        ]
+      },
+      {
+        "day": "Thu",
+        "hours": [
+          13.2,
+          11.0,
+          9.2,
+          10.5,
+          13.7,
+          19.8,
+          33.1,
+          56.6,
+          66.0,
+          57.7,
+          43.1,
+          39.8,
+          42.9,
+          42.1,
+          45.3,
+          50.6,
+          62.4,
+          69.4,
+          66.9,
+          58.0,
+          43.9,
+          31.3,
+          26.0,
+          17.8
+        ]
+      },
+      {
+        "day": "Fri",
+        "hours": [
+          13.4,
+          10.7,
+          10.4,
+          11.5,
+          13.4,
+          20.9,
+          34.3,
+          59.3,
+          67.5,
+          59.0,
+          45.0,
+          41.2,
+          44.4,
+          43.4,
+          46.3,
+          53.5,
+          64.8,
+          72.6,
+          68.8,
+          59.3,
+          44.2,
+          34.1,
+          26.1,
+          17.4
+        ]
+      },
+      {
+        "day": "Sat",
+        "hours": [
+          12.7,
+          10.0,
+          8.7,
+          7.7,
+          8.8,
+          9.9,
+          12.8,
+          17.5,
+          23.6,
+          28.9,
+          31.7,
+          35.8,
+          39.0,
+          39.7,
+          40.0,
+          39.9,
+          38.2,
+          38.5,
+          36.2,
+          30.8,
+          27.6,
+          24.1,
+          18.7,
+          15.0
+        ]
+      },
+      {
+        "day": "Sun",
+        "hours": [
+          12.0,
+          9.3,
+          7.7,
+          7.4,
+          6.5,
+          9.1,
+          11.1,
+          17.2,
+          21.1,
+          26.2,
+          28.3,
+          33.2,
+          35.0,
+          35.1,
+          37.6,
+          35.9,
+          35.4,
+          33.8,
+          31.6,
+          28.5,
+          25.3,
+          20.2,
+          17.3,
+          13.5
+        ]
+      }
+    ]
+  },
+  "corridors": [
+    {
+      "location_id": 1,
+      "corridor_name": "Atlantic Ave",
+      "borough": "Brooklyn",
+      "road_type": "Arterial",
+      "speed_limit_mph": 25,
+      "lanes": 6,
+      "latitude": 40.6844,
+      "longitude": -73.9776,
+      "risk_score": 83.2,
+      "risk_tier": "Critical",
+      "s_accident": 100.0,
+      "c_congestion": 69.7,
+      "overall_congestion": 45.6,
+      "v_trend": 75.0,
+      "trend": "UP",
+      "incidents_total": 278,
+      "incidents_30d": 26,
+      "casualties_total": 201,
+      "severity_breakdown": {
+        "Minor": 110,
+        "Moderate": 92,
+        "Severe": 59,
+        "Fatal": 17
+      },
+      "top_contributing_factor": "Speeding",
+      "recommended_intervention": "Deploy Traffic Enforcement Officers + Dynamic Signal Timing Override (07:00-09:00, 16:00-19:00)",
+      "recommended_resources": {
+        "officers": 3,
+        "signal_units": 2,
+        "vms_boards": 2
+      },
+      "hourly_risk": [
+        {
+          "hour": 0,
+          "congestion": 16.2,
+          "incidents": 4,
+          "risk_score": 26.9
+        },
+        {
+          "hour": 1,
+          "congestion": 13.8,
+          "incidents": 6,
+          "risk_score": 30.4
+        },
+        {
+          "hour": 2,
+          "congestion": 12.3,
+          "incidents": 2,
+          "risk_score": 24.3
+        },
+        {
+          "hour": 3,
+          "congestion": 12.6,
+          "incidents": 6,
+          "risk_score": 27.5
+        },
+        {
+          "hour": 4,
+          "congestion": 15.4,
+          "incidents": 8,
+          "risk_score": 31.0
+        },
+        {
+          "hour": 5,
+          "congestion": 23.1,
+          "incidents": 4,
+          "risk_score": 35.5
+        },
+        {
+          "hour": 6,
+          "congestion": 36.0,
+          "incidents": 7,
+          "risk_score": 38.5
+        },
+        {
+          "hour": 7,
+          "congestion": 60.8,
+          "incidents": 19,
+          "risk_score": 63.9
+        },
+        {
+          "hour": 8,
+          "congestion": 69.4,
+          "incidents": 21,
+          "risk_score": 69.4
+        },
+        {
+          "hour": 9,
+          "congestion": 64.1,
+          "incidents": 19,
+          "risk_score": 81.2
+        },
+        {
+          "hour": 10,
+          "congestion": 52.5,
+          "incidents": 9,
+          "risk_score": 48.0
+        },
+        {
+          "hour": 11,
+          "congestion": 51.9,
+          "incidents": 9,
+          "risk_score": 44.0
+        },
+        {
+          "hour": 12,
+          "congestion": 55.0,
+          "incidents": 14,
+          "risk_score": 52.2
+        },
+        {
+          "hour": 13,
+          "congestion": 54.5,
+          "incidents": 15,
+          "risk_score": 54.3
+        },
+        {
+          "hour": 14,
+          "congestion": 57.1,
+          "incidents": 12,
+          "risk_score": 50.5
+        },
+        {
+          "hour": 15,
+          "congestion": 63.7,
+          "incidents": 14,
+          "risk_score": 56.5
+        },
+        {
+          "hour": 16,
+          "congestion": 73.2,
+          "incidents": 27,
+          "risk_score": 67.6
+        },
+        {
+          "hour": 17,
+          "congestion": 79.2,
+          "incidents": 15,
+          "risk_score": 62.3
+        },
+        {
+          "hour": 18,
+          "congestion": 76.0,
+          "incidents": 23,
+          "risk_score": 81.6
+        },
+        {
+          "hour": 19,
+          "congestion": 65.4,
+          "incidents": 15,
+          "risk_score": 58.7
+        },
+        {
+          "hour": 20,
+          "congestion": 50.3,
+          "incidents": 9,
+          "risk_score": 41.6
+        },
+        {
+          "hour": 21,
+          "congestion": 39.7,
+          "incidents": 9,
+          "risk_score": 41.6
+        },
+        {
+          "hour": 22,
+          "congestion": 30.8,
+          "incidents": 6,
+          "risk_score": 42.6
+        },
+        {
+          "hour": 23,
+          "congestion": 21.7,
+          "incidents": 5,
+          "risk_score": 29.7
+        }
+      ]
+    },
+    {
+      "location_id": 2,
+      "corridor_name": "Grand Concourse",
+      "borough": "Bronx",
+      "road_type": "Boulevard",
+      "speed_limit_mph": 25,
+      "lanes": 6,
+      "latitude": 40.8266,
+      "longitude": -73.9225,
+      "risk_score": 69.3,
+      "risk_tier": "High",
+      "s_accident": 95.8,
+      "c_congestion": 72.9,
+      "overall_congestion": 47.8,
+      "v_trend": 21.9,
+      "trend": "DOWN",
+      "incidents_total": 254,
+      "incidents_30d": 20,
+      "casualties_total": 206,
+      "severity_breakdown": {
+        "Minor": 94,
+        "Moderate": 81,
+        "Severe": 64,
+        "Fatal": 15
+      },
+      "top_contributing_factor": "Distracted Driving",
+      "recommended_intervention": "Deploy Variable Message Signs (VMS Boards) + Automated Speed/Red-Light Camera Audit",
+      "recommended_resources": {
+        "officers": 1,
+        "signal_units": 1,
+        "vms_boards": 2
+      },
+      "hourly_risk": [
+        {
+          "hour": 0,
+          "congestion": 17.1,
+          "incidents": 3,
+          "risk_score": 17.9
+        },
+        {
+          "hour": 1,
+          "congestion": 14.7,
+          "incidents": 6,
+          "risk_score": 14.4
+        },
+        {
+          "hour": 2,
+          "congestion": 12.8,
+          "incidents": 2,
+          "risk_score": 13.8
+        },
+        {
+          "hour": 3,
+          "congestion": 13.1,
+          "incidents": 1,
+          "risk_score": 12.7
+        },
+        {
+          "hour": 4,
+          "congestion": 16.1,
+          "incidents": 4,
+          "risk_score": 16.4
+        },
+        {
+          "hour": 5,
+          "congestion": 24.2,
+          "incidents": 3,
+          "risk_score": 16.6
+        },
+        {
+          "hour": 6,
+          "congestion": 38.0,
+          "incidents": 8,
+          "risk_score": 31.0
+        },
+        {
+          "hour": 7,
+          "congestion": 64.1,
+          "incidents": 17,
+          "risk_score": 67.9
+        },
+        {
+          "hour": 8,
+          "congestion": 72.9,
+          "incidents": 13,
+          "risk_score": 52.7
+        },
+        {
+          "hour": 9,
+          "congestion": 67.2,
+          "incidents": 20,
+          "risk_score": 59.5
+        },
+        {
+          "hour": 10,
+          "congestion": 54.8,
+          "incidents": 15,
+          "risk_score": 38.0
+        },
+        {
+          "hour": 11,
+          "congestion": 54.6,
+          "incidents": 9,
+          "risk_score": 40.2
+        },
+        {
+          "hour": 12,
+          "congestion": 56.9,
+          "incidents": 7,
+          "risk_score": 30.3
+        },
+        {
+          "hour": 13,
+          "congestion": 57.3,
+          "incidents": 11,
+          "risk_score": 45.7
+        },
+        {
+          "hour": 14,
+          "congestion": 60.0,
+          "incidents": 13,
+          "risk_score": 48.2
+        },
+        {
+          "hour": 15,
+          "congestion": 66.5,
+          "incidents": 15,
+          "risk_score": 54.3
+        },
+        {
+          "hour": 16,
+          "congestion": 76.5,
+          "incidents": 17,
+          "risk_score": 54.0
+        },
+        {
+          "hour": 17,
+          "congestion": 81.9,
+          "incidents": 17,
+          "risk_score": 58.9
+        },
+        {
+          "hour": 18,
+          "congestion": 78.8,
+          "incidents": 18,
+          "risk_score": 70.4
+        },
+        {
+          "hour": 19,
+          "congestion": 68.9,
+          "incidents": 18,
+          "risk_score": 58.5
+        },
+        {
+          "hour": 20,
+          "congestion": 53.3,
+          "incidents": 14,
+          "risk_score": 37.8
+        },
+        {
+          "hour": 21,
+          "congestion": 41.6,
+          "incidents": 7,
+          "risk_score": 31.8
+        },
+        {
+          "hour": 22,
+          "congestion": 32.5,
+          "incidents": 10,
+          "risk_score": 27.5
+        },
+        {
+          "hour": 23,
+          "congestion": 23.2,
+          "incidents": 6,
+          "risk_score": 18.9
+        }
+      ]
+    },
+    {
+      "location_id": 5,
+      "corridor_name": "Northern Blvd",
+      "borough": "Queens",
+      "road_type": "Arterial",
+      "speed_limit_mph": 25,
+      "lanes": 4,
+      "latitude": 40.7556,
+      "longitude": -73.8842,
+      "risk_score": 69.3,
+      "risk_tier": "High",
+      "s_accident": 54.6,
+      "c_congestion": 64.3,
+      "overall_congestion": 42.0,
+      "v_trend": 100.0,
+      "trend": "UP",
+      "incidents_total": 187,
+      "incidents_30d": 17,
+      "casualties_total": 131,
+      "severity_breakdown": {
+        "Minor": 91,
+        "Moderate": 59,
+        "Severe": 31,
+        "Fatal": 6
+      },
+      "top_contributing_factor": "Speeding",
+      "recommended_intervention": "Deploy Variable Message Signs (VMS Boards) + Automated Speed/Red-Light Camera Audit",
+      "recommended_resources": {
+        "officers": 1,
+        "signal_units": 1,
+        "vms_boards": 2
+      },
+      "hourly_risk": [
+        {
+          "hour": 0,
+          "congestion": 14.8,
+          "incidents": 2,
+          "risk_score": 31.5
+        },
+        {
+          "hour": 1,
+          "congestion": 13.1,
+          "incidents": 0,
+          "risk_score": 29.6
+        },
+        {
+          "hour": 2,
+          "congestion": 11.4,
+          "incidents": 1,
+          "risk_score": 31.0
+        },
+        {
+          "hour": 3,
+          "congestion": 11.2,
+          "incidents": 2,
+          "risk_score": 32.9
+        },
+        {
+          "hour": 4,
+          "congestion": 14.1,
+          "incidents": 3,
+          "risk_score": 35.8
+        },
+        {
+          "hour": 5,
+          "congestion": 21.6,
+          "incidents": 3,
+          "risk_score": 37.2
+        },
+        {
+          "hour": 6,
+          "congestion": 33.3,
+          "incidents": 6,
+          "risk_score": 41.9
+        },
+        {
+          "hour": 7,
+          "congestion": 55.9,
+          "incidents": 9,
+          "risk_score": 63.6
+        },
+        {
+          "hour": 8,
+          "congestion": 64.3,
+          "incidents": 14,
+          "risk_score": 81.6
+        },
+        {
+          "hour": 9,
+          "congestion": 59.2,
+          "incidents": 7,
+          "risk_score": 64.7
+        },
+        {
+          "hour": 10,
+          "congestion": 48.5,
+          "incidents": 7,
+          "risk_score": 53.1
+        },
+        {
+          "hour": 11,
+          "congestion": 47.4,
+          "incidents": 9,
+          "risk_score": 60.6
+        },
+        {
+          "hour": 12,
+          "congestion": 49.9,
+          "incidents": 11,
+          "risk_score": 60.2
+        },
+        {
+          "hour": 13,
+          "congestion": 50.5,
+          "incidents": 4,
+          "risk_score": 47.9
+        },
+        {
+          "hour": 14,
+          "congestion": 53.1,
+          "incidents": 10,
+          "risk_score": 76.4
+        },
+        {
+          "hour": 15,
+          "congestion": 58.5,
+          "incidents": 14,
+          "risk_score": 74.3
+        },
+        {
+          "hour": 16,
+          "congestion": 67.3,
+          "incidents": 13,
+          "risk_score": 74.1
+        },
+        {
+          "hour": 17,
+          "congestion": 72.9,
+          "incidents": 10,
+          "risk_score": 61.0
+        },
+        {
+          "hour": 18,
+          "congestion": 70.1,
+          "incidents": 17,
+          "risk_score": 89.6
+        },
+        {
+          "hour": 19,
+          "congestion": 60.6,
+          "incidents": 19,
+          "risk_score": 78.3
+        },
+        {
+          "hour": 20,
+          "congestion": 46.4,
+          "incidents": 8,
+          "risk_score": 59.6
+        },
+        {
+          "hour": 21,
+          "congestion": 36.2,
+          "incidents": 11,
+          "risk_score": 56.7
+        },
+        {
+          "hour": 22,
+          "congestion": 28.3,
+          "incidents": 1,
+          "risk_score": 36.9
+        },
+        {
+          "hour": 23,
+          "congestion": 20.1,
+          "incidents": 6,
+          "risk_score": 51.7
+        }
+      ]
+    },
+    {
+      "location_id": 3,
+      "corridor_name": "Queens Blvd",
+      "borough": "Queens",
+      "road_type": "Boulevard",
+      "speed_limit_mph": 25,
+      "lanes": 8,
+      "latitude": 40.7336,
+      "longitude": -73.8712,
+      "risk_score": 68.7,
+      "risk_tier": "High",
+      "s_accident": 72.2,
+      "c_congestion": 70.2,
+      "overall_congestion": 45.9,
+      "v_trend": 60.9,
+      "trend": "UP",
+      "incidents_total": 249,
+      "incidents_30d": 26,
+      "casualties_total": 171,
+      "severity_breakdown": {
+        "Minor": 121,
+        "Moderate": 78,
+        "Severe": 43,
+        "Fatal": 7
+      },
+      "top_contributing_factor": "Speeding",
+      "recommended_intervention": "Deploy Variable Message Signs (VMS Boards) + Automated Speed/Red-Light Camera Audit",
+      "recommended_resources": {
+        "officers": 1,
+        "signal_units": 1,
+        "vms_boards": 2
+      },
+      "hourly_risk": [
+        {
+          "hour": 0,
+          "congestion": 16.4,
+          "incidents": 1,
+          "risk_score": 22.5
+        },
+        {
+          "hour": 1,
+          "congestion": 13.5,
+          "incidents": 2,
+          "risk_score": 21.0
+        },
+        {
+          "hour": 2,
+          "congestion": 12.5,
+          "incidents": 1,
+          "risk_score": 20.1
+        },
+        {
+          "hour": 3,
+          "congestion": 12.4,
+          "incidents": 2,
+          "risk_score": 21.6
+        },
+        {
+          "hour": 4,
+          "congestion": 15.5,
+          "incidents": 8,
+          "risk_score": 36.1
+        },
+        {
+          "hour": 5,
+          "congestion": 23.2,
+          "incidents": 9,
+          "risk_score": 34.1
+        },
+        {
+          "hour": 6,
+          "congestion": 36.5,
+          "incidents": 9,
+          "risk_score": 47.0
+        },
+        {
+          "hour": 7,
+          "congestion": 61.1,
+          "incidents": 16,
+          "risk_score": 64.3
+        },
+        {
+          "hour": 8,
+          "congestion": 70.3,
+          "incidents": 24,
+          "risk_score": 79.8
+        },
+        {
+          "hour": 9,
+          "congestion": 64.5,
+          "incidents": 18,
+          "risk_score": 67.5
+        },
+        {
+          "hour": 10,
+          "congestion": 52.8,
+          "incidents": 9,
+          "risk_score": 46.5
+        },
+        {
+          "hour": 11,
+          "congestion": 52.4,
+          "incidents": 9,
+          "risk_score": 51.5
+        },
+        {
+          "hour": 12,
+          "congestion": 55.0,
+          "incidents": 16,
+          "risk_score": 66.3
+        },
+        {
+          "hour": 13,
+          "congestion": 54.8,
+          "incidents": 11,
+          "risk_score": 43.1
+        },
+        {
+          "hour": 14,
+          "congestion": 57.8,
+          "incidents": 18,
+          "risk_score": 69.3
+        },
+        {
+          "hour": 15,
+          "congestion": 64.0,
+          "incidents": 6,
+          "risk_score": 46.8
+        },
+        {
+          "hour": 16,
+          "congestion": 73.5,
+          "incidents": 14,
+          "risk_score": 64.6
+        },
+        {
+          "hour": 17,
+          "congestion": 79.8,
+          "incidents": 24,
+          "risk_score": 73.9
+        },
+        {
+          "hour": 18,
+          "congestion": 75.9,
+          "incidents": 12,
+          "risk_score": 63.3
+        },
+        {
+          "hour": 19,
+          "congestion": 66.5,
+          "incidents": 15,
+          "risk_score": 58.5
+        },
+        {
+          "hour": 20,
+          "congestion": 50.8,
+          "incidents": 7,
+          "risk_score": 43.8
+        },
+        {
+          "hour": 21,
+          "congestion": 39.6,
+          "incidents": 7,
+          "risk_score": 39.8
+        },
+        {
+          "hour": 22,
+          "congestion": 31.1,
+          "incidents": 8,
+          "risk_score": 33.3
+        },
+        {
+          "hour": 23,
+          "congestion": 22.5,
+          "incidents": 3,
+          "risk_score": 26.7
+        }
+      ]
+    },
+    {
+      "location_id": 6,
+      "corridor_name": "Flatbush Ave",
+      "borough": "Brooklyn",
+      "road_type": "Avenue",
+      "speed_limit_mph": 25,
+      "lanes": 4,
+      "latitude": 40.6627,
+      "longitude": -73.9619,
+      "risk_score": 67.4,
+      "risk_tier": "High",
+      "s_accident": 49.1,
+      "c_congestion": 67.6,
+      "overall_congestion": 44.2,
+      "v_trend": 96.4,
+      "trend": "UP",
+      "incidents_total": 173,
+      "incidents_30d": 13,
+      "casualties_total": 120,
+      "severity_breakdown": {
+        "Minor": 89,
+        "Moderate": 56,
+        "Severe": 20,
+        "Fatal": 8
+      },
+      "top_contributing_factor": "Speeding",
+      "recommended_intervention": "Deploy Variable Message Signs (VMS Boards) + Automated Speed/Red-Light Camera Audit",
+      "recommended_resources": {
+        "officers": 1,
+        "signal_units": 1,
+        "vms_boards": 2
+      },
+      "hourly_risk": [
+        {
+          "hour": 0,
+          "congestion": 16.0,
+          "incidents": 2,
+          "risk_score": 31.0
+        },
+        {
+          "hour": 1,
+          "congestion": 13.7,
+          "incidents": 2,
+          "risk_score": 30.2
+        },
+        {
+          "hour": 2,
+          "congestion": 12.3,
+          "incidents": 2,
+          "risk_score": 29.7
+        },
+        {
+          "hour": 3,
+          "congestion": 12.2,
+          "incidents": 2,
+          "risk_score": 33.5
+        },
+        {
+          "hour": 4,
+          "congestion": 15.2,
+          "incidents": 3,
+          "risk_score": 32.6
+        },
+        {
+          "hour": 5,
+          "congestion": 22.2,
+          "incidents": 6,
+          "risk_score": 42.0
+        },
+        {
+          "hour": 6,
+          "congestion": 35.3,
+          "incidents": 3,
+          "risk_score": 40.9
+        },
+        {
+          "hour": 7,
+          "congestion": 58.8,
+          "incidents": 9,
+          "risk_score": 60.6
+        },
+        {
+          "hour": 8,
+          "congestion": 67.6,
+          "incidents": 13,
+          "risk_score": 71.3
+        },
+        {
+          "hour": 9,
+          "congestion": 62.2,
+          "incidents": 11,
+          "risk_score": 63.0
+        },
+        {
+          "hour": 10,
+          "congestion": 50.5,
+          "incidents": 14,
+          "risk_score": 71.0
+        },
+        {
+          "hour": 11,
+          "congestion": 50.5,
+          "incidents": 8,
+          "risk_score": 59.6
+        },
+        {
+          "hour": 12,
+          "congestion": 52.7,
+          "incidents": 11,
+          "risk_score": 57.2
+        },
+        {
+          "hour": 13,
+          "congestion": 52.7,
+          "incidents": 6,
+          "risk_score": 66.7
+        },
+        {
+          "hour": 14,
+          "congestion": 55.6,
+          "incidents": 6,
+          "risk_score": 53.7
+        },
+        {
+          "hour": 15,
+          "congestion": 61.6,
+          "incidents": 4,
+          "risk_score": 50.8
+        },
+        {
+          "hour": 16,
+          "congestion": 70.8,
+          "incidents": 15,
+          "risk_score": 88.9
+        },
+        {
+          "hour": 17,
+          "congestion": 77.1,
+          "incidents": 15,
+          "risk_score": 69.5
+        },
+        {
+          "hour": 18,
+          "congestion": 73.0,
+          "incidents": 13,
+          "risk_score": 84.6
+        },
+        {
+          "hour": 19,
+          "congestion": 63.5,
+          "incidents": 9,
+          "risk_score": 72.4
+        },
+        {
+          "hour": 20,
+          "congestion": 49.3,
+          "incidents": 8,
+          "risk_score": 50.2
+        },
+        {
+          "hour": 21,
+          "congestion": 38.1,
+          "incidents": 3,
+          "risk_score": 40.6
+        },
+        {
+          "hour": 22,
+          "congestion": 29.5,
+          "incidents": 7,
+          "risk_score": 46.5
+        },
+        {
+          "hour": 23,
+          "congestion": 21.6,
+          "incidents": 1,
+          "risk_score": 32.3
+        }
+      ]
+    },
+    {
+      "location_id": 8,
+      "corridor_name": "2nd Ave",
+      "borough": "Manhattan",
+      "road_type": "Avenue",
+      "speed_limit_mph": 25,
+      "lanes": 5,
+      "latitude": 40.758,
+      "longitude": -73.9673,
+      "risk_score": 67.4,
+      "risk_tier": "High",
+      "s_accident": 43.5,
+      "c_congestion": 71.4,
+      "overall_congestion": 46.7,
+      "v_trend": 100.0,
+      "trend": "UP",
+      "incidents_total": 142,
+      "incidents_30d": 11,
+      "casualties_total": 90,
+      "severity_breakdown": {
+        "Minor": 76,
+        "Moderate": 34,
+        "Severe": 25,
+        "Fatal": 7
+      },
+      "top_contributing_factor": "Speeding",
+      "recommended_intervention": "Deploy Variable Message Signs (VMS Boards) + Automated Speed/Red-Light Camera Audit",
+      "recommended_resources": {
+        "officers": 1,
+        "signal_units": 1,
+        "vms_boards": 2
+      },
+      "hourly_risk": [
+        {
+          "hour": 0,
+          "congestion": 16.7,
+          "incidents": 1,
+          "risk_score": 31.7
+        },
+        {
+          "hour": 1,
+          "congestion": 14.2,
+          "incidents": 2,
+          "risk_score": 36.9
+        },
+        {
+          "hour": 2,
+          "congestion": 12.5,
+          "incidents": 2,
+          "risk_score": 48.5
+        },
+        {
+          "hour": 3,
+          "congestion": 13.1,
+          "incidents": 1,
+          "risk_score": 32.2
+        },
+        {
+          "hour": 4,
+          "congestion": 15.8,
+          "incidents": 2,
+          "risk_score": 32.3
+        },
+        {
+          "hour": 5,
+          "congestion": 23.8,
+          "incidents": 0,
+          "risk_score": 33.3
+        },
+        {
+          "hour": 6,
+          "congestion": 36.9,
+          "incidents": 4,
+          "risk_score": 57.1
+        },
+        {
+          "hour": 7,
+          "congestion": 62.8,
+          "incidents": 12,
+          "risk_score": 67.9
+        },
+        {
+          "hour": 8,
+          "congestion": 71.0,
+          "incidents": 12,
+          "risk_score": 88.1
+        },
+        {
+          "hour": 9,
+          "congestion": 65.8,
+          "incidents": 11,
+          "risk_score": 68.0
+        },
+        {
+          "hour": 10,
+          "congestion": 53.1,
+          "incidents": 4,
+          "risk_score": 50.6
+        },
+        {
+          "hour": 11,
+          "congestion": 53.0,
+          "incidents": 4,
+          "risk_score": 57.5
+        },
+        {
+          "hour": 12,
+          "congestion": 55.9,
+          "incidents": 7,
+          "risk_score": 50.6
+        },
+        {
+          "hour": 13,
+          "congestion": 55.9,
+          "incidents": 7,
+          "risk_score": 80.2
+        },
+        {
+          "hour": 14,
+          "congestion": 59.0,
+          "incidents": 3,
+          "risk_score": 63.9
+        },
+        {
+          "hour": 15,
+          "congestion": 65.0,
+          "incidents": 7,
+          "risk_score": 71.2
+        },
+        {
+          "hour": 16,
+          "congestion": 74.7,
+          "incidents": 12,
+          "risk_score": 77.2
+        },
+        {
+          "hour": 17,
+          "congestion": 80.7,
+          "incidents": 16,
+          "risk_score": 82.8
+        },
+        {
+          "hour": 18,
+          "congestion": 77.0,
+          "incidents": 12,
+          "risk_score": 91.9
+        },
+        {
+          "hour": 19,
+          "congestion": 67.6,
+          "incidents": 7,
+          "risk_score": 77.3
+        },
+        {
+          "hour": 20,
+          "congestion": 51.5,
+          "incidents": 6,
+          "risk_score": 65.6
+        },
+        {
+          "hour": 21,
+          "congestion": 40.3,
+          "incidents": 5,
+          "risk_score": 48.7
+        },
+        {
+          "hour": 22,
+          "congestion": 31.5,
+          "incidents": 4,
+          "risk_score": 43.0
+        },
+        {
+          "hour": 23,
+          "congestion": 22.7,
+          "incidents": 1,
+          "risk_score": 33.8
+        }
+      ]
+    },
+    {
+      "location_id": 7,
+      "corridor_name": "Fordham Rd",
+      "borough": "Bronx",
+      "road_type": "Arterial",
+      "speed_limit_mph": 25,
+      "lanes": 4,
+      "latitude": 40.8615,
+      "longitude": -73.8979,
+      "risk_score": 59.6,
+      "risk_tier": "Moderate",
+      "s_accident": 39.6,
+      "c_congestion": 60.4,
+      "overall_congestion": 39.6,
+      "v_trend": 90.6,
+      "trend": "UP",
+      "incidents_total": 159,
+      "incidents_30d": 16,
+      "casualties_total": 102,
+      "severity_breakdown": {
+        "Minor": 78,
+        "Moderate": 59,
+        "Severe": 21,
+        "Fatal": 1
+      },
+      "top_contributing_factor": "Speeding",
+      "recommended_intervention": "Routine automated monitoring and quarterly signal timing verification",
+      "recommended_resources": {
+        "officers": 0,
+        "signal_units": 1,
+        "vms_boards": 0
+      },
+      "hourly_risk": [
+        {
+          "hour": 0,
+          "congestion": 14.0,
+          "incidents": 2,
+          "risk_score": 31.9
+        },
+        {
+          "hour": 1,
+          "congestion": 12.1,
+          "incidents": 1,
+          "risk_score": 30.2
+        },
+        {
+          "hour": 2,
+          "congestion": 10.7,
+          "incidents": 3,
+          "risk_score": 40.4
+        },
+        {
+          "hour": 3,
+          "congestion": 11.1,
+          "incidents": 0,
+          "risk_score": 26.5
+        },
+        {
+          "hour": 4,
+          "congestion": 13.2,
+          "incidents": 4,
+          "risk_score": 44.6
+        },
+        {
+          "hour": 5,
+          "congestion": 19.9,
+          "incidents": 5,
+          "risk_score": 39.4
+        },
+        {
+          "hour": 6,
+          "congestion": 31.4,
+          "incidents": 2,
+          "risk_score": 35.8
+        },
+        {
+          "hour": 7,
+          "congestion": 52.4,
+          "incidents": 5,
+          "risk_score": 50.7
+        },
+        {
+          "hour": 8,
+          "congestion": 60.3,
+          "incidents": 10,
+          "risk_score": 69.7
+        },
+        {
+          "hour": 9,
+          "congestion": 55.6,
+          "incidents": 10,
+          "risk_score": 65.9
+        },
+        {
+          "hour": 10,
+          "congestion": 45.3,
+          "incidents": 7,
+          "risk_score": 63.4
+        },
+        {
+          "hour": 11,
+          "congestion": 45.0,
+          "incidents": 10,
+          "risk_score": 60.0
+        },
+        {
+          "hour": 12,
+          "congestion": 47.4,
+          "incidents": 11,
+          "risk_score": 64.1
+        },
+        {
+          "hour": 13,
+          "congestion": 47.1,
+          "incidents": 10,
+          "risk_score": 58.6
+        },
+        {
+          "hour": 14,
+          "congestion": 49.7,
+          "incidents": 9,
+          "risk_score": 69.3
+        },
+        {
+          "hour": 15,
+          "congestion": 55.2,
+          "incidents": 10,
+          "risk_score": 70.1
+        },
+        {
+          "hour": 16,
+          "congestion": 63.1,
+          "incidents": 10,
+          "risk_score": 79.3
+        },
+        {
+          "hour": 17,
+          "congestion": 69.2,
+          "incidents": 12,
+          "risk_score": 77.1
+        },
+        {
+          "hour": 18,
+          "congestion": 65.4,
+          "incidents": 10,
+          "risk_score": 73.6
+        },
+        {
+          "hour": 19,
+          "congestion": 56.9,
+          "incidents": 13,
+          "risk_score": 82.6
+        },
+        {
+          "hour": 20,
+          "congestion": 43.7,
+          "incidents": 6,
+          "risk_score": 50.9
+        },
+        {
+          "hour": 21,
+          "congestion": 34.6,
+          "incidents": 2,
+          "risk_score": 49.9
+        },
+        {
+          "hour": 22,
+          "congestion": 26.8,
+          "incidents": 6,
+          "risk_score": 60.2
+        },
+        {
+          "hour": 23,
+          "congestion": 19.2,
+          "incidents": 1,
+          "risk_score": 32.6
+        }
+      ]
+    },
+    {
+      "location_id": 4,
+      "corridor_name": "Hylan Blvd",
+      "borough": "Staten Island",
+      "road_type": "Boulevard",
+      "speed_limit_mph": 35,
+      "lanes": 4,
+      "latitude": 40.5754,
+      "longitude": -74.1157,
+      "risk_score": 52.5,
+      "risk_tier": "Moderate",
+      "s_accident": 67.6,
+      "c_congestion": 52.1,
+      "overall_congestion": 34.0,
+      "v_trend": 28.8,
+      "trend": "DOWN",
+      "incidents_total": 209,
+      "incidents_30d": 17,
+      "casualties_total": 164,
+      "severity_breakdown": {
+        "Minor": 79,
+        "Moderate": 81,
+        "Severe": 43,
+        "Fatal": 6
+      },
+      "top_contributing_factor": "Speeding",
+      "recommended_intervention": "Routine automated monitoring and quarterly signal timing verification",
+      "recommended_resources": {
+        "officers": 0,
+        "signal_units": 1,
+        "vms_boards": 0
+      },
+      "hourly_risk": [
+        {
+          "hour": 0,
+          "congestion": 12.7,
+          "incidents": 2,
+          "risk_score": 16.7
+        },
+        {
+          "hour": 1,
+          "congestion": 10.4,
+          "incidents": 3,
+          "risk_score": 12.4
+        },
+        {
+          "hour": 2,
+          "congestion": 9.4,
+          "incidents": 2,
+          "risk_score": 12.5
+        },
+        {
+          "hour": 3,
+          "congestion": 9.4,
+          "incidents": 3,
+          "risk_score": 14.0
+        },
+        {
+          "hour": 4,
+          "congestion": 11.5,
+          "incidents": 2,
+          "risk_score": 15.3
+        },
+        {
+          "hour": 5,
+          "congestion": 17.0,
+          "incidents": 2,
+          "risk_score": 21.3
+        },
+        {
+          "hour": 6,
+          "congestion": 26.9,
+          "incidents": 6,
+          "risk_score": 23.7
+        },
+        {
+          "hour": 7,
+          "congestion": 45.3,
+          "incidents": 14,
+          "risk_score": 49.4
+        },
+        {
+          "hour": 8,
+          "congestion": 52.0,
+          "incidents": 8,
+          "risk_score": 42.6
+        },
+        {
+          "hour": 9,
+          "congestion": 47.9,
+          "incidents": 21,
+          "risk_score": 61.0
+        },
+        {
+          "hour": 10,
+          "congestion": 38.7,
+          "incidents": 6,
+          "risk_score": 30.9
+        },
+        {
+          "hour": 11,
+          "congestion": 38.2,
+          "incidents": 13,
+          "risk_score": 53.5
+        },
+        {
+          "hour": 12,
+          "congestion": 40.9,
+          "incidents": 15,
+          "risk_score": 41.3
+        },
+        {
+          "hour": 13,
+          "congestion": 40.4,
+          "incidents": 6,
+          "risk_score": 28.4
+        },
+        {
+          "hour": 14,
+          "congestion": 42.9,
+          "incidents": 11,
+          "risk_score": 43.0
+        },
+        {
+          "hour": 15,
+          "congestion": 47.1,
+          "incidents": 13,
+          "risk_score": 46.5
+        },
+        {
+          "hour": 16,
+          "congestion": 54.3,
+          "incidents": 15,
+          "risk_score": 46.0
+        },
+        {
+          "hour": 17,
+          "congestion": 59.2,
+          "incidents": 15,
+          "risk_score": 47.7
+        },
+        {
+          "hour": 18,
+          "congestion": 56.7,
+          "incidents": 10,
+          "risk_score": 41.2
+        },
+        {
+          "hour": 19,
+          "congestion": 49.4,
+          "incidents": 19,
+          "risk_score": 64.5
+        },
+        {
+          "hour": 20,
+          "congestion": 38.0,
+          "incidents": 5,
+          "risk_score": 32.2
+        },
+        {
+          "hour": 21,
+          "congestion": 29.1,
+          "incidents": 13,
+          "risk_score": 35.1
+        },
+        {
+          "hour": 22,
+          "congestion": 22.9,
+          "incidents": 3,
+          "risk_score": 22.8
+        },
+        {
+          "hour": 23,
+          "congestion": 16.3,
+          "incidents": 2,
+          "risk_score": 18.0
+        }
+      ]
+    },
+    {
+      "location_id": 10,
+      "corridor_name": "FDR Drive",
+      "borough": "Manhattan",
+      "road_type": "Highway",
+      "speed_limit_mph": 40,
+      "lanes": 6,
+      "latitude": 40.7465,
+      "longitude": -73.9712,
+      "risk_score": 44.6,
+      "risk_tier": "Moderate",
+      "s_accident": 18.9,
+      "c_congestion": 75.9,
+      "overall_congestion": 49.9,
+      "v_trend": 41.7,
+      "trend": "DOWN",
+      "incidents_total": 95,
+      "incidents_30d": 7,
+      "casualties_total": 41,
+      "severity_breakdown": {
+        "Minor": 67,
+        "Moderate": 18,
+        "Severe": 9,
+        "Fatal": 1
+      },
+      "top_contributing_factor": "Speeding",
+      "recommended_intervention": "Routine automated monitoring and quarterly signal timing verification",
+      "recommended_resources": {
+        "officers": 0,
+        "signal_units": 1,
+        "vms_boards": 0
+      },
+      "hourly_risk": [
+        {
+          "hour": 0,
+          "congestion": 17.8,
+          "incidents": 2,
+          "risk_score": 23.3
+        },
+        {
+          "hour": 1,
+          "congestion": 15.3,
+          "incidents": 2,
+          "risk_score": 19.1
+        },
+        {
+          "hour": 2,
+          "congestion": 13.6,
+          "incidents": 1,
+          "risk_score": 26.8
+        },
+        {
+          "hour": 3,
+          "congestion": 13.6,
+          "incidents": 1,
+          "risk_score": 16.8
+        },
+        {
+          "hour": 4,
+          "congestion": 16.8,
+          "incidents": 1,
+          "risk_score": 28.0
+        },
+        {
+          "hour": 5,
+          "congestion": 25.1,
+          "incidents": 3,
+          "risk_score": 47.5
+        },
+        {
+          "hour": 6,
+          "congestion": 39.7,
+          "incidents": 3,
+          "risk_score": 32.7
+        },
+        {
+          "hour": 7,
+          "congestion": 66.8,
+          "incidents": 7,
+          "risk_score": 58.8
+        },
+        {
+          "hour": 8,
+          "congestion": 75.7,
+          "incidents": 6,
+          "risk_score": 56.9
+        },
+        {
+          "hour": 9,
+          "congestion": 70.1,
+          "incidents": 5,
+          "risk_score": 53.3
+        },
+        {
+          "hour": 10,
+          "congestion": 57.5,
+          "incidents": 3,
+          "risk_score": 38.9
+        },
+        {
+          "hour": 11,
+          "congestion": 57.1,
+          "incidents": 1,
+          "risk_score": 32.1
+        },
+        {
+          "hour": 12,
+          "congestion": 59.8,
+          "incidents": 8,
+          "risk_score": 68.0
+        },
+        {
+          "hour": 13,
+          "congestion": 59.8,
+          "incidents": 2,
+          "risk_score": 38.0
+        },
+        {
+          "hour": 14,
+          "congestion": 63.0,
+          "incidents": 5,
+          "risk_score": 40.8
+        },
+        {
+          "hour": 15,
+          "congestion": 69.6,
+          "incidents": 3,
+          "risk_score": 39.8
+        },
+        {
+          "hour": 16,
+          "congestion": 80.1,
+          "incidents": 8,
+          "risk_score": 51.8
+        },
+        {
+          "hour": 17,
+          "congestion": 84.6,
+          "incidents": 6,
+          "risk_score": 53.4
+        },
+        {
+          "hour": 18,
+          "congestion": 82.3,
+          "incidents": 6,
+          "risk_score": 52.5
+        },
+        {
+          "hour": 19,
+          "congestion": 72.1,
+          "incidents": 8,
+          "risk_score": 75.7
+        },
+        {
+          "hour": 20,
+          "congestion": 55.8,
+          "incidents": 7,
+          "risk_score": 64.9
+        },
+        {
+          "hour": 21,
+          "congestion": 43.5,
+          "incidents": 1,
+          "risk_score": 27.3
+        },
+        {
+          "hour": 22,
+          "congestion": 33.9,
+          "incidents": 5,
+          "risk_score": 34.0
+        },
+        {
+          "hour": 23,
+          "congestion": 24.0,
+          "incidents": 1,
+          "risk_score": 20.5
+        }
+      ]
+    },
+    {
+      "location_id": 9,
+      "corridor_name": "Canal St",
+      "borough": "Manhattan",
+      "road_type": "Arterial",
+      "speed_limit_mph": 25,
+      "lanes": 4,
+      "latitude": 40.7185,
+      "longitude": -74.0001,
+      "risk_score": 41.0,
+      "risk_tier": "Moderate",
+      "s_accident": 21.3,
+      "c_congestion": 78.1,
+      "overall_congestion": 51.5,
+      "v_trend": 20.8,
+      "trend": "DOWN",
+      "incidents_total": 104,
+      "incidents_30d": 7,
+      "casualties_total": 51,
+      "severity_breakdown": {
+        "Minor": 66,
+        "Moderate": 29,
+        "Severe": 8,
+        "Fatal": 1
+      },
+      "top_contributing_factor": "Speeding",
+      "recommended_intervention": "Routine automated monitoring and quarterly signal timing verification",
+      "recommended_resources": {
+        "officers": 0,
+        "signal_units": 1,
+        "vms_boards": 0
+      },
+      "hourly_risk": [
+        {
+          "hour": 0,
+          "congestion": 18.7,
+          "incidents": 2,
+          "risk_score": 22.4
+        },
+        {
+          "hour": 1,
+          "congestion": 15.8,
+          "incidents": 1,
+          "risk_score": 12.1
+        },
+        {
+          "hour": 2,
+          "congestion": 13.7,
+          "incidents": 1,
+          "risk_score": 14.0
+        },
+        {
+          "hour": 3,
+          "congestion": 14.2,
+          "incidents": 2,
+          "risk_score": 12.8
+        },
+        {
+          "hour": 4,
+          "congestion": 17.2,
+          "incidents": 2,
+          "risk_score": 13.9
+        },
+        {
+          "hour": 5,
+          "congestion": 26.4,
+          "incidents": 1,
+          "risk_score": 18.4
+        },
+        {
+          "hour": 6,
+          "congestion": 41.1,
+          "incidents": 6,
+          "risk_score": 46.2
+        },
+        {
+          "hour": 7,
+          "congestion": 69.3,
+          "incidents": 5,
+          "risk_score": 41.5
+        },
+        {
+          "hour": 8,
+          "congestion": 78.1,
+          "incidents": 8,
+          "risk_score": 48.5
+        },
+        {
+          "hour": 9,
+          "congestion": 72.3,
+          "incidents": 3,
+          "risk_score": 34.5
+        },
+        {
+          "hour": 10,
+          "congestion": 59.8,
+          "incidents": 5,
+          "risk_score": 38.1
+        },
+        {
+          "hour": 11,
+          "congestion": 59.1,
+          "incidents": 1,
+          "risk_score": 29.9
+        },
+        {
+          "hour": 12,
+          "congestion": 61.8,
+          "incidents": 4,
+          "risk_score": 37.5
+        },
+        {
+          "hour": 13,
+          "congestion": 62.2,
+          "incidents": 4,
+          "risk_score": 35.0
+        },
+        {
+          "hour": 14,
+          "congestion": 65.3,
+          "incidents": 4,
+          "risk_score": 44.1
+        },
+        {
+          "hour": 15,
+          "congestion": 72.2,
+          "incidents": 7,
+          "risk_score": 45.2
+        },
+        {
+          "hour": 16,
+          "congestion": 82.6,
+          "incidents": 7,
+          "risk_score": 59.4
+        },
+        {
+          "hour": 17,
+          "congestion": 85.8,
+          "incidents": 8,
+          "risk_score": 53.9
+        },
+        {
+          "hour": 18,
+          "congestion": 83.9,
+          "incidents": 8,
+          "risk_score": 61.2
+        },
+        {
+          "hour": 19,
+          "congestion": 74.6,
+          "incidents": 8,
+          "risk_score": 71.3
+        },
+        {
+          "hour": 20,
+          "congestion": 57.7,
+          "incidents": 8,
+          "risk_score": 41.4
+        },
+        {
+          "hour": 21,
+          "congestion": 44.7,
+          "incidents": 5,
+          "risk_score": 35.5
+        },
+        {
+          "hour": 22,
+          "congestion": 35.2,
+          "incidents": 2,
+          "risk_score": 22.8
+        },
+        {
+          "hour": 23,
+          "congestion": 24.8,
+          "incidents": 2,
+          "risk_score": 16.6
+        }
+      ]
+    }
+  ],
+  "resource_history": {
+    "All": [
+      {
+        "date": "2026-11-15",
+        "label": "11/15",
+        "officers": 4,
+        "signal_units": 1,
+        "vms_boards": 5,
+        "daily_incidents": 6,
+        "avg_risk_delta": -0.8
+      },
+      {
+        "date": "2026-11-16",
+        "label": "11/16",
+        "officers": 5,
+        "signal_units": 6,
+        "vms_boards": 5,
+        "daily_incidents": 7,
+        "avg_risk_delta": -1.96
+      },
+      {
+        "date": "2026-11-17",
+        "label": "11/17",
+        "officers": 4,
+        "signal_units": 6,
+        "vms_boards": 6,
+        "daily_incidents": 3,
+        "avg_risk_delta": -1.12
+      },
+      {
+        "date": "2026-11-18",
+        "label": "11/18",
+        "officers": 5,
+        "signal_units": 5,
+        "vms_boards": 2,
+        "daily_incidents": 5,
+        "avg_risk_delta": -1.27
+      },
+      {
+        "date": "2026-11-19",
+        "label": "11/19",
+        "officers": 4,
+        "signal_units": 6,
+        "vms_boards": 5,
+        "daily_incidents": 3,
+        "avg_risk_delta": -1.05
+      },
+      {
+        "date": "2026-11-20",
+        "label": "11/20",
+        "officers": 7,
+        "signal_units": 3,
+        "vms_boards": 5,
+        "daily_incidents": 8,
+        "avg_risk_delta": -1.24
+      },
+      {
+        "date": "2026-11-21",
+        "label": "11/21",
+        "officers": 2,
+        "signal_units": 6,
+        "vms_boards": 1,
+        "daily_incidents": 4,
+        "avg_risk_delta": -0.66
+      },
+      {
+        "date": "2026-11-22",
+        "label": "11/22",
+        "officers": 2,
+        "signal_units": 1,
+        "vms_boards": 2,
+        "daily_incidents": 6,
+        "avg_risk_delta": -0.45
+      },
+      {
+        "date": "2026-11-23",
+        "label": "11/23",
+        "officers": 4,
+        "signal_units": 3,
+        "vms_boards": 1,
+        "daily_incidents": 6,
+        "avg_risk_delta": -0.56
+      },
+      {
+        "date": "2026-11-24",
+        "label": "11/24",
+        "officers": 5,
+        "signal_units": 5,
+        "vms_boards": 2,
+        "daily_incidents": 5,
+        "avg_risk_delta": -1.07
+      },
+      {
+        "date": "2026-11-25",
+        "label": "11/25",
+        "officers": 8,
+        "signal_units": 4,
+        "vms_boards": 4,
+        "daily_incidents": 6,
+        "avg_risk_delta": -1.25
+      },
+      {
+        "date": "2026-11-26",
+        "label": "11/26",
+        "officers": 4,
+        "signal_units": 6,
+        "vms_boards": 2,
+        "daily_incidents": 9,
+        "avg_risk_delta": -1.11
+      },
+      {
+        "date": "2026-11-27",
+        "label": "11/27",
+        "officers": 5,
+        "signal_units": 4,
+        "vms_boards": 3,
+        "daily_incidents": 4,
+        "avg_risk_delta": -1.14
+      },
+      {
+        "date": "2026-11-28",
+        "label": "11/28",
+        "officers": 3,
+        "signal_units": 3,
+        "vms_boards": 3,
+        "daily_incidents": 3,
+        "avg_risk_delta": -1.0
+      }
+    ],
+    "Manhattan": [
+      {
+        "date": "2026-11-15",
+        "label": "11/15",
+        "officers": 1,
+        "signal_units": 0,
+        "vms_boards": 0
+      },
+      {
+        "date": "2026-11-16",
+        "label": "11/16",
+        "officers": 0,
+        "signal_units": 0,
+        "vms_boards": 0
+      },
+      {
+        "date": "2026-11-17",
+        "label": "11/17",
+        "officers": 0,
+        "signal_units": 1,
+        "vms_boards": 1
+      },
+      {
+        "date": "2026-11-18",
+        "label": "11/18",
+        "officers": 0,
+        "signal_units": 0,
+        "vms_boards": 0
+      },
+      {
+        "date": "2026-11-19",
+        "label": "11/19",
+        "officers": 0,
+        "signal_units": 0,
+        "vms_boards": 1
+      },
+      {
+        "date": "2026-11-20",
+        "label": "11/20",
+        "officers": 0,
+        "signal_units": 0,
+        "vms_boards": 0
+      },
+      {
+        "date": "2026-11-21",
+        "label": "11/21",
+        "officers": 1,
+        "signal_units": 0,
+        "vms_boards": 0
+      },
+      {
+        "date": "2026-11-22",
+        "label": "11/22",
+        "officers": 0,
+        "signal_units": 0,
+        "vms_boards": 1
+      },
+      {
+        "date": "2026-11-23",
+        "label": "11/23",
+        "officers": 0,
+        "signal_units": 1,
+        "vms_boards": 0
+      },
+      {
+        "date": "2026-11-24",
+        "label": "11/24",
+        "officers": 0,
+        "signal_units": 1,
+        "vms_boards": 0
+      },
+      {
+        "date": "2026-11-25",
+        "label": "11/25",
+        "officers": 1,
+        "signal_units": 1,
+        "vms_boards": 0
+      },
+      {
+        "date": "2026-11-26",
+        "label": "11/26",
+        "officers": 0,
+        "signal_units": 1,
+        "vms_boards": 0
+      },
+      {
+        "date": "2026-11-27",
+        "label": "11/27",
+        "officers": 1,
+        "signal_units": 2,
+        "vms_boards": 1
+      },
+      {
+        "date": "2026-11-28",
+        "label": "11/28",
+        "officers": 0,
+        "signal_units": 0,
+        "vms_boards": 0
+      }
+    ],
+    "Brooklyn": [
+      {
+        "date": "2026-11-15",
+        "label": "11/15",
+        "officers": 0,
+        "signal_units": 0,
+        "vms_boards": 1
+      },
+      {
+        "date": "2026-11-16",
+        "label": "11/16",
+        "officers": 0,
+        "signal_units": 2,
+        "vms_boards": 1
+      },
+      {
+        "date": "2026-11-17",
+        "label": "11/17",
+        "officers": 0,
+        "signal_units": 1,
+        "vms_boards": 1
+      },
+      {
+        "date": "2026-11-18",
+        "label": "11/18",
+        "officers": 1,
+        "signal_units": 2,
+        "vms_boards": 1
+      },
+      {
+        "date": "2026-11-19",
+        "label": "11/19",
+        "officers": 1,
+        "signal_units": 2,
+        "vms_boards": 1
+      },
+      {
+        "date": "2026-11-20",
+        "label": "11/20",
+        "officers": 3,
+        "signal_units": 1,
+        "vms_boards": 1
+      },
+      {
+        "date": "2026-11-21",
+        "label": "11/21",
+        "officers": 1,
+        "signal_units": 1,
+        "vms_boards": 1
+      },
+      {
+        "date": "2026-11-22",
+        "label": "11/22",
+        "officers": 0,
+        "signal_units": 0,
+        "vms_boards": 1
+      },
+      {
+        "date": "2026-11-23",
+        "label": "11/23",
+        "officers": 1,
+        "signal_units": 1,
+        "vms_boards": 1
+      },
+      {
+        "date": "2026-11-24",
+        "label": "11/24",
+        "officers": 1,
+        "signal_units": 2,
+        "vms_boards": 0
+      },
+      {
+        "date": "2026-11-25",
+        "label": "11/25",
+        "officers": 2,
+        "signal_units": 2,
+        "vms_boards": 1
+      },
+      {
+        "date": "2026-11-26",
+        "label": "11/26",
+        "officers": 1,
+        "signal_units": 2,
+        "vms_boards": 1
+      },
+      {
+        "date": "2026-11-27",
+        "label": "11/27",
+        "officers": 0,
+        "signal_units": 1,
+        "vms_boards": 1
+      },
+      {
+        "date": "2026-11-28",
+        "label": "11/28",
+        "officers": 1,
+        "signal_units": 0,
+        "vms_boards": 1
+      }
+    ],
+    "Queens": [
+      {
+        "date": "2026-11-15",
+        "label": "11/15",
+        "officers": 2,
+        "signal_units": 0,
+        "vms_boards": 1
+      },
+      {
+        "date": "2026-11-16",
+        "label": "11/16",
+        "officers": 3,
+        "signal_units": 1,
+        "vms_boards": 2
+      },
+      {
+        "date": "2026-11-17",
+        "label": "11/17",
+        "officers": 2,
+        "signal_units": 2,
+        "vms_boards": 1
+      },
+      {
+        "date": "2026-11-18",
+        "label": "11/18",
+        "officers": 1,
+        "signal_units": 1,
+        "vms_boards": 1
+      },
+      {
+        "date": "2026-11-19",
+        "label": "11/19",
+        "officers": 1,
+        "signal_units": 1,
+        "vms_boards": 0
+      },
+      {
+        "date": "2026-11-20",
+        "label": "11/20",
+        "officers": 1,
+        "signal_units": 1,
+        "vms_boards": 1
+      },
+      {
+        "date": "2026-11-21",
+        "label": "11/21",
+        "officers": 0,
+        "signal_units": 2,
+        "vms_boards": 0
+      },
+      {
+        "date": "2026-11-22",
+        "label": "11/22",
+        "officers": 0,
+        "signal_units": 1,
+        "vms_boards": 0
+      },
+      {
+        "date": "2026-11-23",
+        "label": "11/23",
+        "officers": 1,
+        "signal_units": 0,
+        "vms_boards": 0
+      },
+      {
+        "date": "2026-11-24",
+        "label": "11/24",
+        "officers": 3,
+        "signal_units": 1,
+        "vms_boards": 1
+      },
+      {
+        "date": "2026-11-25",
+        "label": "11/25",
+        "officers": 3,
+        "signal_units": 0,
+        "vms_boards": 2
+      },
+      {
+        "date": "2026-11-26",
+        "label": "11/26",
+        "officers": 1,
+        "signal_units": 1,
+        "vms_boards": 1
+      },
+      {
+        "date": "2026-11-27",
+        "label": "11/27",
+        "officers": 2,
+        "signal_units": 0,
+        "vms_boards": 0
+      },
+      {
+        "date": "2026-11-28",
+        "label": "11/28",
+        "officers": 0,
+        "signal_units": 1,
+        "vms_boards": 2
+      }
+    ],
+    "Bronx": [
+      {
+        "date": "2026-11-15",
+        "label": "11/15",
+        "officers": 1,
+        "signal_units": 1,
+        "vms_boards": 2
+      },
+      {
+        "date": "2026-11-16",
+        "label": "11/16",
+        "officers": 1,
+        "signal_units": 3,
+        "vms_boards": 1
+      },
+      {
+        "date": "2026-11-17",
+        "label": "11/17",
+        "officers": 2,
+        "signal_units": 2,
+        "vms_boards": 2
+      },
+      {
+        "date": "2026-11-18",
+        "label": "11/18",
+        "officers": 3,
+        "signal_units": 1,
+        "vms_boards": 0
+      },
+      {
+        "date": "2026-11-19",
+        "label": "11/19",
+        "officers": 2,
+        "signal_units": 2,
+        "vms_boards": 2
+      },
+      {
+        "date": "2026-11-20",
+        "label": "11/20",
+        "officers": 3,
+        "signal_units": 1,
+        "vms_boards": 2
+      },
+      {
+        "date": "2026-11-21",
+        "label": "11/21",
+        "officers": 0,
+        "signal_units": 3,
+        "vms_boards": 0
+      },
+      {
+        "date": "2026-11-22",
+        "label": "11/22",
+        "officers": 2,
+        "signal_units": 0,
+        "vms_boards": 0
+      },
+      {
+        "date": "2026-11-23",
+        "label": "11/23",
+        "officers": 2,
+        "signal_units": 1,
+        "vms_boards": 0
+      },
+      {
+        "date": "2026-11-24",
+        "label": "11/24",
+        "officers": 1,
+        "signal_units": 0,
+        "vms_boards": 1
+      },
+      {
+        "date": "2026-11-25",
+        "label": "11/25",
+        "officers": 2,
+        "signal_units": 1,
+        "vms_boards": 1
+      },
+      {
+        "date": "2026-11-26",
+        "label": "11/26",
+        "officers": 2,
+        "signal_units": 2,
+        "vms_boards": 0
+      },
+      {
+        "date": "2026-11-27",
+        "label": "11/27",
+        "officers": 2,
+        "signal_units": 0,
+        "vms_boards": 1
+      },
+      {
+        "date": "2026-11-28",
+        "label": "11/28",
+        "officers": 2,
+        "signal_units": 1,
+        "vms_boards": 0
+      }
+    ],
+    "Staten Island": [
+      {
+        "date": "2026-11-15",
+        "label": "11/15",
+        "officers": 0,
+        "signal_units": 0,
+        "vms_boards": 1
+      },
+      {
+        "date": "2026-11-16",
+        "label": "11/16",
+        "officers": 1,
+        "signal_units": 0,
+        "vms_boards": 1
+      },
+      {
+        "date": "2026-11-17",
+        "label": "11/17",
+        "officers": 0,
+        "signal_units": 0,
+        "vms_boards": 1
+      },
+      {
+        "date": "2026-11-18",
+        "label": "11/18",
+        "officers": 0,
+        "signal_units": 1,
+        "vms_boards": 0
+      },
+      {
+        "date": "2026-11-19",
+        "label": "11/19",
+        "officers": 0,
+        "signal_units": 1,
+        "vms_boards": 1
+      },
+      {
+        "date": "2026-11-20",
+        "label": "11/20",
+        "officers": 0,
+        "signal_units": 0,
+        "vms_boards": 1
+      },
+      {
+        "date": "2026-11-21",
+        "label": "11/21",
+        "officers": 0,
+        "signal_units": 0,
+        "vms_boards": 0
+      },
+      {
+        "date": "2026-11-22",
+        "label": "11/22",
+        "officers": 0,
+        "signal_units": 0,
+        "vms_boards": 0
+      },
+      {
+        "date": "2026-11-23",
+        "label": "11/23",
+        "officers": 0,
+        "signal_units": 0,
+        "vms_boards": 0
+      },
+      {
+        "date": "2026-11-24",
+        "label": "11/24",
+        "officers": 0,
+        "signal_units": 1,
+        "vms_boards": 0
+      },
+      {
+        "date": "2026-11-25",
+        "label": "11/25",
+        "officers": 0,
+        "signal_units": 0,
+        "vms_boards": 0
+      },
+      {
+        "date": "2026-11-26",
+        "label": "11/26",
+        "officers": 0,
+        "signal_units": 0,
+        "vms_boards": 0
+      },
+      {
+        "date": "2026-11-27",
+        "label": "11/27",
+        "officers": 0,
+        "signal_units": 1,
+        "vms_boards": 0
+      },
+      {
+        "date": "2026-11-28",
+        "label": "11/28",
+        "officers": 0,
+        "signal_units": 1,
+        "vms_boards": 0
+      }
+    ]
+  },
+  "anomalies": [
+    {
+      "timestamp": "2026-04-10 09:00:00",
+      "location_id": 4,
+      "corridor_name": "Hylan Blvd",
+      "borough": "Staten Island",
+      "hour_of_day": 9,
+      "congestion_score": 90.9,
+      "ma_7d": 48.4,
+      "z_score": 2.89
+    },
+    {
+      "timestamp": "2026-02-05 09:00:00",
+      "location_id": 7,
+      "corridor_name": "Fordham Rd",
+      "borough": "Bronx",
+      "hour_of_day": 9,
+      "congestion_score": 86.9,
+      "ma_7d": 55.2,
+      "z_score": 2.67
+    },
+    {
+      "timestamp": "2026-03-04 09:00:00",
+      "location_id": 4,
+      "corridor_name": "Hylan Blvd",
+      "borough": "Staten Island",
+      "hour_of_day": 9,
+      "congestion_score": 79.2,
+      "ma_7d": 47.6,
+      "z_score": 2.59
+    },
+    {
+      "timestamp": "2026-09-04 09:00:00",
+      "location_id": 4,
+      "corridor_name": "Hylan Blvd",
+      "borough": "Staten Island",
+      "hour_of_day": 9,
+      "congestion_score": 84.6,
+      "ma_7d": 47.7,
+      "z_score": 2.58
+    },
+    {
+      "timestamp": "2026-11-12 09:00:00",
+      "location_id": 4,
+      "corridor_name": "Hylan Blvd",
+      "borough": "Staten Island",
+      "hour_of_day": 9,
+      "congestion_score": 76.5,
+      "ma_7d": 45.8,
+      "z_score": 2.54
+    },
+    {
+      "timestamp": "2026-02-05 18:00:00",
+      "location_id": 4,
+      "corridor_name": "Hylan Blvd",
+      "borough": "Staten Island",
+      "hour_of_day": 18,
+      "congestion_score": 91.9,
+      "ma_7d": 51.3,
+      "z_score": 2.54
+    },
+    {
+      "timestamp": "2026-11-12 09:00:00",
+      "location_id": 7,
+      "corridor_name": "Fordham Rd",
+      "borough": "Bronx",
+      "hour_of_day": 9,
+      "congestion_score": 89.8,
+      "ma_7d": 52.3,
+      "z_score": 2.48
+    },
+    {
+      "timestamp": "2025-12-02 09:00:00",
+      "location_id": 5,
+      "corridor_name": "Northern Blvd",
+      "borough": "Queens",
+      "hour_of_day": 9,
+      "congestion_score": 63.5,
+      "ma_7d": 40.6,
+      "z_score": 2.48
+    },
+    {
+      "timestamp": "2026-04-10 09:00:00",
+      "location_id": 7,
+      "corridor_name": "Fordham Rd",
+      "borough": "Bronx",
+      "hour_of_day": 9,
+      "congestion_score": 99.1,
+      "ma_7d": 55.1,
+      "z_score": 2.47
+    },
+    {
+      "timestamp": "2026-04-10 08:00:00",
+      "location_id": 4,
+      "corridor_name": "Hylan Blvd",
+      "borough": "Staten Island",
+      "hour_of_day": 8,
+      "congestion_score": 98.9,
+      "ma_7d": 52.8,
+      "z_score": 2.37
+    },
+    {
+      "timestamp": "2026-04-10 09:00:00",
+      "location_id": 5,
+      "corridor_name": "Northern Blvd",
+      "borough": "Queens",
+      "hour_of_day": 9,
+      "congestion_score": 99.5,
+      "ma_7d": 61.0,
+      "z_score": 2.34
+    },
+    {
+      "timestamp": "2026-11-12 18:00:00",
+      "location_id": 4,
+      "corridor_name": "Hylan Blvd",
+      "borough": "Staten Island",
+      "hour_of_day": 18,
+      "congestion_score": 92.2,
+      "ma_7d": 55.4,
+      "z_score": 2.32
+    },
+    {
+      "timestamp": "2026-03-04 09:00:00",
+      "location_id": 5,
+      "corridor_name": "Northern Blvd",
+      "borough": "Queens",
+      "hour_of_day": 9,
+      "congestion_score": 92.7,
+      "ma_7d": 54.8,
+      "z_score": 2.32
+    },
+    {
+      "timestamp": "2026-04-10 17:00:00",
+      "location_id": 4,
+      "corridor_name": "Hylan Blvd",
+      "borough": "Staten Island",
+      "hour_of_day": 17,
+      "congestion_score": 94.0,
+      "ma_7d": 60.5,
+      "z_score": 2.31
+    },
+    {
+      "timestamp": "2026-02-05 09:00:00",
+      "location_id": 1,
+      "corridor_name": "Atlantic Ave",
+      "borough": "Brooklyn",
+      "hour_of_day": 9,
+      "congestion_score": 99.5,
+      "ma_7d": 55.2,
+      "z_score": 2.31
+    }
+  ]
+}

@@ -1,0 +1,787 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.900238,
+          40.862168
+        ]
+      },
+      "properties": {
+        "cluster_id": 8,
+        "corridor_name": "Fordham Rd",
+        "borough": "Bronx",
+        "intersection": "W Fordham Rd & Jerome Ave",
+        "incident_count": 152,
+        "total_severity_weight": 482,
+        "casualties": 115,
+        "risk_score": 79.8,
+        "top_contributing_factor": "Speeding",
+        "peak_hour": 15,
+        "severe_or_fatal": 32
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.956345,
+          40.680499
+        ]
+      },
+      "properties": {
+        "cluster_id": 10,
+        "corridor_name": "Atlantic Ave",
+        "borough": "Brooklyn",
+        "intersection": "Atlantic Ave & Nostrand Ave",
+        "incident_count": 79,
+        "total_severity_weight": 313,
+        "casualties": 61,
+        "risk_score": 74.1,
+        "top_contributing_factor": "Speeding",
+        "peak_hour": 18,
+        "severe_or_fatal": 21
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.977672,
+          40.684495
+        ]
+      },
+      "properties": {
+        "cluster_id": 9,
+        "corridor_name": "Atlantic Ave",
+        "borough": "Brooklyn",
+        "intersection": "Atlantic Ave & Flatbush Ave",
+        "incident_count": 91,
+        "total_severity_weight": 309,
+        "casualties": 65,
+        "risk_score": 73.7,
+        "top_contributing_factor": "Speeding",
+        "peak_hour": 8,
+        "severe_or_fatal": 22
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.921853,
+          40.743811
+        ]
+      },
+      "properties": {
+        "cluster_id": 28,
+        "corridor_name": "Queens Blvd",
+        "borough": "Queens",
+        "intersection": "Queens Blvd & 43rd St",
+        "incident_count": 103,
+        "total_severity_weight": 323,
+        "casualties": 75,
+        "risk_score": 67.9,
+        "top_contributing_factor": "Distracted Driving",
+        "peak_hour": 7,
+        "severe_or_fatal": 21
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.930158,
+          40.677864
+        ]
+      },
+      "properties": {
+        "cluster_id": 0,
+        "corridor_name": "Atlantic Ave",
+        "borough": "Brooklyn",
+        "intersection": "Atlantic Ave & Utica Ave",
+        "incident_count": 55,
+        "total_severity_weight": 239,
+        "casualties": 37,
+        "risk_score": 66.4,
+        "top_contributing_factor": "Distracted Driving",
+        "peak_hour": 16,
+        "severe_or_fatal": 17
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.92245,
+          40.826699
+        ]
+      },
+      "properties": {
+        "cluster_id": 11,
+        "corridor_name": "Grand Concourse",
+        "borough": "Bronx",
+        "intersection": "Grand Concourse & E 161st St",
+        "incident_count": 72,
+        "total_severity_weight": 286,
+        "casualties": 52,
+        "risk_score": 64.3,
+        "top_contributing_factor": "Speeding",
+        "peak_hour": 16,
+        "severe_or_fatal": 21
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.914158,
+          40.84415
+        ]
+      },
+      "properties": {
+        "cluster_id": 29,
+        "corridor_name": "Grand Concourse",
+        "borough": "Bronx",
+        "intersection": "Grand Concourse & E Tremont Ave",
+        "incident_count": 70,
+        "total_severity_weight": 284,
+        "casualties": 59,
+        "risk_score": 64.1,
+        "top_contributing_factor": "Distracted Driving",
+        "peak_hour": 19,
+        "severe_or_fatal": 23
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.896758,
+          40.67535
+        ]
+      },
+      "properties": {
+        "cluster_id": 14,
+        "corridor_name": "Atlantic Ave",
+        "borough": "Brooklyn",
+        "intersection": "Atlantic Ave & Pennsylvania Ave",
+        "incident_count": 53,
+        "total_severity_weight": 193,
+        "casualties": 38,
+        "risk_score": 61.6,
+        "top_contributing_factor": "Distracted Driving",
+        "peak_hour": 9,
+        "severe_or_fatal": 16
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.889832,
+          40.874962
+        ]
+      },
+      "properties": {
+        "cluster_id": 6,
+        "corridor_name": "Grand Concourse",
+        "borough": "Bronx",
+        "intersection": "Grand Concourse & Bedford Park Blvd",
+        "incident_count": 54,
+        "total_severity_weight": 210,
+        "casualties": 46,
+        "risk_score": 56.4,
+        "top_contributing_factor": "Distracted Driving",
+        "peak_hour": 18,
+        "severe_or_fatal": 17
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.924975,
+          40.752552
+        ]
+      },
+      "properties": {
+        "cluster_id": 20,
+        "corridor_name": "Northern Blvd",
+        "borough": "Queens",
+        "intersection": "Northern Blvd & Steinway St",
+        "incident_count": 56,
+        "total_severity_weight": 182,
+        "casualties": 37,
+        "risk_score": 53.5,
+        "top_contributing_factor": "Distracted Driving",
+        "peak_hour": 19,
+        "severe_or_fatal": 10
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.975537,
+          40.745497
+        ]
+      },
+      "properties": {
+        "cluster_id": 2,
+        "corridor_name": "2nd Ave",
+        "borough": "Manhattan",
+        "intersection": "2nd Ave & E 34th St",
+        "incident_count": 68,
+        "total_severity_weight": 190,
+        "casualties": 40,
+        "risk_score": 53.4,
+        "top_contributing_factor": "Speeding",
+        "peak_hour": 17,
+        "severe_or_fatal": 12
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.830526,
+          40.759724
+        ]
+      },
+      "properties": {
+        "cluster_id": 18,
+        "corridor_name": "Northern Blvd",
+        "borough": "Queens",
+        "intersection": "Northern Blvd & Main St",
+        "incident_count": 57,
+        "total_severity_weight": 177,
+        "casualties": 39,
+        "risk_score": 53.0,
+        "top_contributing_factor": "Speeding",
+        "peak_hour": 18,
+        "severe_or_fatal": 13
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.115649,
+          40.575377
+        ]
+      },
+      "properties": {
+        "cluster_id": 17,
+        "corridor_name": "Hylan Blvd",
+        "borough": "Staten Island",
+        "intersection": "Hylan Blvd & Midland Ave",
+        "incident_count": 70,
+        "total_severity_weight": 252,
+        "casualties": 49,
+        "risk_score": 52.4,
+        "top_contributing_factor": "Speeding",
+        "peak_hour": 9,
+        "severe_or_fatal": 18
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.871268,
+          40.733513
+        ]
+      },
+      "properties": {
+        "cluster_id": 23,
+        "corridor_name": "Queens Blvd",
+        "borough": "Queens",
+        "intersection": "Queens Blvd & Woodhaven Blvd",
+        "incident_count": 52,
+        "total_severity_weight": 170,
+        "casualties": 33,
+        "risk_score": 52.0,
+        "top_contributing_factor": "Distracted Driving",
+        "peak_hour": 12,
+        "severe_or_fatal": 13
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.980642,
+          40.688935
+        ]
+      },
+      "properties": {
+        "cluster_id": 33,
+        "corridor_name": "Flatbush Ave",
+        "borough": "Brooklyn",
+        "intersection": "Flatbush Ave & Fulton St",
+        "incident_count": 54,
+        "total_severity_weight": 174,
+        "casualties": 43,
+        "risk_score": 51.7,
+        "top_contributing_factor": "Speeding",
+        "peak_hour": 16,
+        "severe_or_fatal": 9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.882994,
+          40.736913
+        ]
+      },
+      "properties": {
+        "cluster_id": 27,
+        "corridor_name": "Queens Blvd",
+        "borough": "Queens",
+        "intersection": "Queens Blvd & Broadway",
+        "incident_count": 59,
+        "total_severity_weight": 161,
+        "casualties": 36,
+        "risk_score": 51.1,
+        "top_contributing_factor": "Speeding",
+        "peak_hour": 6,
+        "severe_or_fatal": 9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.961962,
+          40.662854
+        ]
+      },
+      "properties": {
+        "cluster_id": 19,
+        "corridor_name": "Flatbush Ave",
+        "borough": "Brooklyn",
+        "intersection": "Flatbush Ave & Empire Blvd",
+        "incident_count": 52,
+        "total_severity_weight": 166,
+        "casualties": 33,
+        "risk_score": 50.9,
+        "top_contributing_factor": "Speeding",
+        "peak_hour": 9,
+        "severe_or_fatal": 11
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.986386,
+          40.73192
+        ]
+      },
+      "properties": {
+        "cluster_id": 13,
+        "corridor_name": "2nd Ave",
+        "borough": "Manhattan",
+        "intersection": "2nd Ave & E 14th St",
+        "incident_count": 47,
+        "total_severity_weight": 135,
+        "casualties": 27,
+        "risk_score": 47.7,
+        "top_contributing_factor": "Speeding",
+        "peak_hour": 7,
+        "severe_or_fatal": 9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.08716,
+          40.596299
+        ]
+      },
+      "properties": {
+        "cluster_id": 24,
+        "corridor_name": "Hylan Blvd",
+        "borough": "Staten Island",
+        "intersection": "Hylan Blvd & Fingerboard Rd",
+        "incident_count": 69,
+        "total_severity_weight": 205,
+        "casualties": 51,
+        "risk_score": 47.5,
+        "top_contributing_factor": "Failure to Yield",
+        "peak_hour": 17,
+        "severe_or_fatal": 12
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.969928,
+          40.673549
+        ]
+      },
+      "properties": {
+        "cluster_id": 1,
+        "corridor_name": "Flatbush Ave",
+        "borough": "Brooklyn",
+        "intersection": "Flatbush Ave & Grand Army Plaza",
+        "incident_count": 48,
+        "total_severity_weight": 128,
+        "casualties": 33,
+        "risk_score": 47.0,
+        "top_contributing_factor": "Speeding",
+        "peak_hour": 18,
+        "severe_or_fatal": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.794269,
+          40.761564
+        ]
+      },
+      "properties": {
+        "cluster_id": 26,
+        "corridor_name": "Northern Blvd",
+        "borough": "Queens",
+        "intersection": "Northern Blvd & Francis Lewis Blvd",
+        "incident_count": 33,
+        "total_severity_weight": 113,
+        "casualties": 29,
+        "risk_score": 46.4,
+        "top_contributing_factor": "Speeding",
+        "peak_hour": 12,
+        "severe_or_fatal": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.844314,
+          40.721366
+        ]
+      },
+      "properties": {
+        "cluster_id": 25,
+        "corridor_name": "Queens Blvd",
+        "borough": "Queens",
+        "intersection": "Queens Blvd & 71st Ave",
+        "incident_count": 35,
+        "total_severity_weight": 107,
+        "casualties": 27,
+        "risk_score": 45.4,
+        "top_contributing_factor": "Failure to Yield",
+        "peak_hour": 8,
+        "severe_or_fatal": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.88417,
+          40.755635
+        ]
+      },
+      "properties": {
+        "cluster_id": 4,
+        "corridor_name": "Northern Blvd",
+        "borough": "Queens",
+        "intersection": "Northern Blvd & 82nd St",
+        "incident_count": 41,
+        "total_severity_weight": 103,
+        "casualties": 26,
+        "risk_score": 45.3,
+        "top_contributing_factor": "Distracted Driving",
+        "peak_hour": 15,
+        "severe_or_fatal": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.954955,
+          40.774379
+        ]
+      },
+      "properties": {
+        "cluster_id": 5,
+        "corridor_name": "2nd Ave",
+        "borough": "Manhattan",
+        "intersection": "2nd Ave & E 80th St",
+        "incident_count": 26,
+        "total_severity_weight": 100,
+        "casualties": 13,
+        "risk_score": 44.1,
+        "top_contributing_factor": "Failure to Yield",
+        "peak_hour": 8,
+        "severe_or_fatal": 8
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.967463,
+          40.758118
+        ]
+      },
+      "properties": {
+        "cluster_id": 16,
+        "corridor_name": "2nd Ave",
+        "borough": "Manhattan",
+        "intersection": "2nd Ave & E 55th St",
+        "incident_count": 26,
+        "total_severity_weight": 72,
+        "casualties": 17,
+        "risk_score": 41.2,
+        "top_contributing_factor": "Speeding",
+        "peak_hour": 8,
+        "severe_or_fatal": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.142144,
+          40.556196
+        ]
+      },
+      "properties": {
+        "cluster_id": 22,
+        "corridor_name": "Hylan Blvd",
+        "borough": "Staten Island",
+        "intersection": "Hylan Blvd & New Dorp Ln",
+        "incident_count": 39,
+        "total_severity_weight": 143,
+        "casualties": 38,
+        "risk_score": 41.1,
+        "top_contributing_factor": "Speeding",
+        "peak_hour": 14,
+        "severe_or_fatal": 9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.948018,
+          40.632673
+        ]
+      },
+      "properties": {
+        "cluster_id": 30,
+        "corridor_name": "Flatbush Ave",
+        "borough": "Brooklyn",
+        "intersection": "Flatbush Ave & Nostrand Ave",
+        "incident_count": 19,
+        "total_severity_weight": 49,
+        "casualties": 11,
+        "risk_score": 38.8,
+        "top_contributing_factor": "Signal Violation",
+        "peak_hour": 8,
+        "severe_or_fatal": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.89052,
+          40.860987
+        ]
+      },
+      "properties": {
+        "cluster_id": 15,
+        "corridor_name": "Fordham Rd",
+        "borough": "Bronx",
+        "intersection": "E Fordham Rd & Webster Ave",
+        "incident_count": 33,
+        "total_severity_weight": 83,
+        "casualties": 19,
+        "risk_score": 38.4,
+        "top_contributing_factor": "Failure to Yield",
+        "peak_hour": 9,
+        "severe_or_fatal": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.880576,
+          40.859018
+        ]
+      },
+      "properties": {
+        "cluster_id": 12,
+        "corridor_name": "Fordham Rd",
+        "borough": "Bronx",
+        "intersection": "E Fordham Rd & Southern Blvd",
+        "incident_count": 32,
+        "total_severity_weight": 82,
+        "casualties": 17,
+        "risk_score": 38.3,
+        "top_contributing_factor": "Distracted Driving",
+        "peak_hour": 16,
+        "severe_or_fatal": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.179547,
+          40.531823
+        ]
+      },
+      "properties": {
+        "cluster_id": 3,
+        "corridor_name": "Hylan Blvd",
+        "borough": "Staten Island",
+        "intersection": "Hylan Blvd & Richmond Ave",
+        "incident_count": 31,
+        "total_severity_weight": 113,
+        "casualties": 26,
+        "risk_score": 38.0,
+        "top_contributing_factor": "Distracted Driving",
+        "peak_hour": 8,
+        "severe_or_fatal": 10
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.998636,
+          40.717782
+        ]
+      },
+      "properties": {
+        "cluster_id": 7,
+        "corridor_name": "Canal St",
+        "borough": "Manhattan",
+        "intersection": "Canal St & Broadway",
+        "incident_count": 60,
+        "total_severity_weight": 126,
+        "casualties": 34,
+        "risk_score": 35.0,
+        "top_contributing_factor": "Speeding",
+        "peak_hour": 20,
+        "severe_or_fatal": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.977853,
+          40.712317
+        ]
+      },
+      "properties": {
+        "cluster_id": 21,
+        "corridor_name": "FDR Drive",
+        "borough": "Manhattan",
+        "intersection": "FDR Dr & Williamsburg Br",
+        "incident_count": 47,
+        "total_severity_weight": 113,
+        "casualties": 20,
+        "risk_score": 35.0,
+        "top_contributing_factor": "Speeding",
+        "peak_hour": 7,
+        "severe_or_fatal": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.943484,
+          40.779719
+        ]
+      },
+      "properties": {
+        "cluster_id": 31,
+        "corridor_name": "FDR Drive",
+        "borough": "Manhattan",
+        "intersection": "FDR Dr & E 92nd St",
+        "incident_count": 23,
+        "total_severity_weight": 47,
+        "casualties": 14,
+        "risk_score": 35.0,
+        "top_contributing_factor": "Distracted Driving",
+        "peak_hour": 8,
+        "severe_or_fatal": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.006304,
+          40.72234
+        ]
+      },
+      "properties": {
+        "cluster_id": 32,
+        "corridor_name": "Canal St",
+        "borough": "Manhattan",
+        "intersection": "Canal St & Varick St",
+        "incident_count": 44,
+        "total_severity_weight": 98,
+        "casualties": 17,
+        "risk_score": 35.0,
+        "top_contributing_factor": "Signal Violation",
+        "peak_hour": 15,
+        "severe_or_fatal": 3
+      }
+    }
+  ]
+}
